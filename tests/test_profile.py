@@ -10,15 +10,20 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
-PUBLIC_REPOS = (
+ACTIVE_PUBLIC_REPOS = (
     "mingzhi-director-lab",
     "aigc-director-workbench",
     "aigc-review-board",
     "minimax-h3-profile-engine",
     "quickanim-25d-kit",
-    "aigc-director-skills",
     "vibe-ship-kit",
 )
+
+ARCHIVED_PUBLIC_REPOS = (
+    "aigc-director-skills",
+)
+
+PUBLIC_REPOS = ACTIVE_PUBLIC_REPOS + ARCHIVED_PUBLIC_REPOS
 
 ALLOWED_ACCOUNT_REPOS = set(PUBLIC_REPOS) | {"Helilyiaan3126"}
 

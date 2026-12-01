@@ -2,6 +2,11 @@
 
 本文件按时间倒序记录 `Helilyiaan3126` 公开主页名片仓的结构升级与门禁演进。
 
+## [0.1.1] - 2026-12-01
+
+### Changed
+- 更新公开开源仓矩阵说明：标注 `aigc-director-skills` 已于 2026-12-01 归档为只读公开历史快照，活跃公开仓调整为 6 个，并同步更新 `tests/test_profile.py` 校验结构（`ACTIVE_PUBLIC_REPOS` + `ARCHIVED_PUBLIC_REPOS`）。
+
 ## [0.1.0] - 2026-12-01
 
 ### 新增

@@ -5,7 +5,7 @@
 ![AIGC Director Tooling](https://img.shields.io/badge/AIGC-Director%20Tooling-1f6feb)
 ![Deterministic 2.5D](https://img.shields.io/badge/Animation-Deterministic%202.5D-8957e5)
 ![Clean-Room Hygiene](https://img.shields.io/badge/Engineering-Clean--Room%20Hygiene-2ea043)
-![Open-Source Repos](https://img.shields.io/badge/Public%20Repos-7-0969da)
+![Open-Source Repos](https://img.shields.io/badge/Active%20Public%20Repos-6-0969da)
 ![License: MIT](https://img.shields.io/badge/License-MIT-6e7781)
 
 > **工作室定位**：专注 **AIGC（Artificial Intelligence Generated Content，人工智能生成内容）导演工业工具链 × 确定性 2.5D 科普动画 × 洁净室 AI 工程化** 的独立开发者工作室。
@@ -17,7 +17,7 @@
 ## 快速导航
 
 - [一、AIGC 创作与工程工具链全景图](#一aigc-创作与工程工具链全景图)
-- [二、7 大公开开源仓导航](#二7-大公开开源仓导航)
+- [二、公开开源仓导航（6 个活跃 + 1 个已归档快照）](#二公开开源仓导航6-个活跃--1-个已归档快照)
 - [三、四条核心工程准则](#三四条核心工程准则)
 - [四、技术栈速览](#四技术栈速览)
 - [五、本名片仓目录与本地自检](#五本名片仓目录与本地自检)
@@ -32,7 +32,7 @@ flowchart LR
     subgraph DIR["AIGC 导演工业主链路"]
         direction LR
         MDL["mingzhi-director-lab<br/>(拉片拆解 / 10 块乐高积木 / 提示词反推)"]
-        SKL["aigc-director-skills<br/>(分镜 / 美术 / 2D 动作技能库)"]
+        SKL["aigc-director-skills<br/>(已归档快照 · 通用导演技能)"]
         WB["aigc-director-workbench<br/>(无限画布导演总控台 / Studio Bridge)"]
         H3["minimax-h3-profile-engine<br/>(声明式编译 / 17*k+5 帧网格门禁)"]
         RB["aigc-review-board<br/>(HTTP 206 审片板 / 真实回执溯源)"]
@@ -55,16 +55,16 @@ flowchart LR
 
 ### 链路分工一目了然
 
-1. **上游结构拆解与方法沉淀**：先由 `mingzhi-director-lab` 把参考成片拆成可量化的镜头结构与三大引擎提示词，再把验证过的分镜、双阶段美术与 2D 动作打法固化进 `aigc-director-skills`（Agent Skills，可复用的智能体技能包）。
+1. **上游结构拆解与方法沉淀**：先由 `mingzhi-director-lab` 把参考成片拆成可量化的镜头结构与三大引擎提示词；通用分镜、双阶段美术与 2D 动作公开快照保存在已归档的 `aigc-director-skills`（活跃个人技能集已迁入私有单源维护）。
 2. **中游画布调度与编译防呆**：在 `aigc-director-workbench` 无限画布中组织分镜卡片与参考资产，经由 `minimax-h3-profile-engine` 将声明式 Profile（固化参数规格）编译为 ComfyUI（节点式生成工作流引擎）可执行图，上线前用 `17*k+5` 帧网格公式与分辨率门禁做 **Fail-Closed（默认拒绝／宁可拦住也不误放行）** 校验。
 3. **旁路确定性出片与下游回执审片**：需要精确时间轴与文字动效的科普镜头走 `quickanim-25d-kit` 的无状态 `renderAt(t)` 渲染通道（按时间戳确定性求值，无跨帧漂移）；全部视频成品最终汇入 `aigc-review-board`，通过 **HTTP 206 Range（分段流式传输，拖进度条免整片重下）** 播放并按真实回执溯源参数。
 4. **全链路洁净交付底座**：`vibe-ship-kit` 为每个开源仓提供零第三方依赖的脱敏扫描、本地 `pre-commit` 密钥拦截与空白目录盲拆验证模板，确保“代码可复现、隐私零外泄”。
 
 ---
 
-## 二、7 大公开开源仓导航
+## 二、公开开源仓导航（6 个活跃 + 1 个已归档快照）
 
-下表列出当前全部 **7 个公开开源仓库**（按导演生产链路与工程底座归类）：
+下表列出当前 **6 个活跃公开开源仓库**与 **1 个已归档公开快照**（按导演生产链路与工程底座归类）：
 
 | 序号 | 公开仓库 | 链路角色 | 核心定位与工程亮点 | 主要技术栈 |
 | :--- | :--- | :--- | :--- | :--- |
@@ -73,12 +73,12 @@ flowchart LR
 | 3 | [aigc-review-board](https://github.com/Helilyiaan3126/aigc-review-board) | 审片与资产回执溯源 | 零第三方依赖独立导演审片板、HTTP 206 Range 播放与真实资产回执（`*_receipt.json`）溯源 | `Python`（标准库）、原生前端 |
 | 4 | [minimax-h3-profile-engine](https://github.com/Helilyiaan3126/minimax-h3-profile-engine) | 声明式编译与运行引擎 | MiniMax H3 / Krea-2 / MOSS / RelayVSR 声明式 ComfyUI 编译引擎与 `17*k+5` 帧网格门禁 | `Python`、`ComfyUI`、`MiniMax H3` |
 | 5 | [quickanim-25d-kit](https://github.com/Helilyiaan3126/quickanim-25d-kit) | 确定性 2.5D 动画套件 | 纯无状态 `renderAt(t)` 2.5D 分层科普动画与混帧率 HyperFrames 渲染套件 | `Node.js`、`HTML/CSS/JS`、`HyperFrames` |
-| 6 | [aigc-director-skills](https://github.com/Helilyiaan3126/aigc-director-skills) | 通用导演 Agent 技能库 | 自研通用导演分镜、2D 动作、双阶段美术与交互式 HTML 教程制作 Agent Skills | `Markdown`、`Python`、`Agent Skills` |
-| 7 | [vibe-ship-kit](https://github.com/Helilyiaan3126/vibe-ship-kit) | 洁净室发仓与安检底座 | 零依赖个人开发者洁净室脱敏、本地密钥拦截与双语开箱发仓工具箱 | `Python`（标准库）、`PowerShell`、`gitleaks` |
+| 6 | [vibe-ship-kit](https://github.com/Helilyiaan3126/vibe-ship-kit) | 洁净室发仓与安检底座 | 零依赖个人开发者洁净室脱敏、本地密钥拦截与双语开箱发仓工具箱 | `Python`（标准库）、`PowerShell`、`gitleaks` |
+| 7 | [aigc-director-skills](https://github.com/Helilyiaan3126/aigc-director-skills) | **已归档快照**（技能库历史版本） | 原开源导演分镜、2D 动作、双阶段美术与交互式 HTML 教程 Agent Skills（2026-12-01 已转为只读归档快照） | `Markdown`、`Python`、`Agent Skills` |
 
 ### 按你的目标快速切入
 
-- **拆参考片 & 反推多引擎提示词** → 先看 [`mingzhi-director-lab`](https://github.com/Helilyiaan3126/mingzhi-director-lab)，再配合 [`aigc-director-skills`](https://github.com/Helilyiaan3126/aigc-director-skills) 复用分镜与美术技能。
+- **拆参考片 & 反推多引擎提示词** → 先看 [`mingzhi-director-lab`](https://github.com/Helilyiaan3126/mingzhi-director-lab)，历史公开技能快照可参考已归档的 [`aigc-director-skills`](https://github.com/Helilyiaan3126/aigc-director-skills)。
 - **管分镜资产 & 固化 MiniMax H3 渲染配方** → 画布与任务调度用 [`aigc-director-workbench`](https://github.com/Helilyiaan3126/aigc-director-workbench)，编译防呆与 `17*k+5` 门禁用 [`minimax-h3-profile-engine`](https://github.com/Helilyiaan3126/minimax-h3-profile-engine)。
 - **做可复现 2.5D 科普动画 & 溯源审片** → 无状态时间轴出片看 [`quickanim-25d-kit`](https://github.com/Helilyiaan3126/quickanim-25d-kit)，本地审片与回执核验看 [`aigc-review-board`](https://github.com/Helilyiaan3126/aigc-review-board)。
 - **把个人项目干净脱敏推送到 GitHub** → 直接套用 [`vibe-ship-kit`](https://github.com/Helilyiaan3126/vibe-ship-kit) 的零依赖扫描脚本与本地 `pre-commit` 防泄密钩子。

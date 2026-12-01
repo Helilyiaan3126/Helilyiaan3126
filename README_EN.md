@@ -5,7 +5,7 @@ English | [简体中文](./README.md)
 ![AIGC Director Tooling](https://img.shields.io/badge/AIGC-Director%20Tooling-1f6feb)
 ![Deterministic 2.5D](https://img.shields.io/badge/Animation-Deterministic%202.5D-8957e5)
 ![Clean-Room Hygiene](https://img.shields.io/badge/Engineering-Clean--Room%20Hygiene-2ea043)
-![Open-Source Repos](https://img.shields.io/badge/Public%20Repos-7-0969da)
+![Open-Source Repos](https://img.shields.io/badge/Active%20Public%20Repos-6-0969da)
 ![License: MIT](https://img.shields.io/badge/License-MIT-6e7781)
 
 > **Studio Focus**: Independent engineering studio building **AIGC (Artificial Intelligence Generated Content) Director Tooling × Deterministic 2.5D Science Animation × Clean-Room AI Engineering**.
@@ -17,7 +17,7 @@ English | [简体中文](./README.md)
 ## Navigation
 
 - [1. AIGC Production & Engineering Toolchain Map](#1-aigc-production--engineering-toolchain-map)
-- [2. Seven Public Open-Source Repositories](#2-seven-public-open-source-repositories)
+- [2. Public Repositories (6 Active + 1 Archived Snapshot)](#2-public-repositories-6-active--1-archived-snapshot)
 - [3. Four Core Engineering Principles](#3-four-core-engineering-principles)
 - [4. Tech Stack at a Glance](#4-tech-stack-at-a-glance)
 - [5. Profile Repository Layout & Local Self-Check](#5-profile-repository-layout--local-self-check)
@@ -32,7 +32,7 @@ flowchart LR
     subgraph DIR["AIGC Director Production Spine"]
         direction LR
         MDL["mingzhi-director-lab<br/>(Shot Decompiler / 10-Block Breakdown / Prompt Compilers)"]
-        SKL["aigc-director-skills<br/>(Storyboard / Art Direction / 2D Action Skills)"]
+        SKL["aigc-director-skills<br/>(Archived Snapshot · Public Skills)"]
         WB["aigc-director-workbench<br/>(Infinite Canvas Control Room / Studio Bridge)"]
         H3["minimax-h3-profile-engine<br/>(Declarative Compiler / 17*k+5 Frame Guard)"]
         RB["aigc-review-board<br/>(HTTP 206 Review Board / Asset Receipts)"]
@@ -55,16 +55,16 @@ flowchart LR
 
 ### How the Pieces Connect
 
-1. **Upstream Decompilation & Skill Crystallization**: `mingzhi-director-lab` breaks reference footage down into a 10-block visual anatomy and compiles prompts across multiple video engines, while proven storyboard, two-stage art direction, and 2D action recipes live as reusable Agent Skills inside `aigc-director-skills`.
+1. **Upstream Decompilation & Skill Crystallization**: `mingzhi-director-lab` breaks reference footage down into a 10-block visual anatomy and compiles prompts across multiple video engines, while the historical open-source snapshot of storyboard, two-stage art direction, and 2D action skills remains archived in `aigc-director-skills` (active personal skills are now maintained privately as a single source).
 2. **Midstream Canvas Control & Compile-Time Guards**: `aigc-director-workbench` organizes shot cards and reference assets on an infinite canvas and bridges them to `minimax-h3-profile-engine`, which compiles declarative profiles into ComfyUI workflows under strict **Fail-Closed** checks (such as the `17*k+5` frame-grid rule and resolution guards).
 3. **Deterministic Side Lane & Receipt-Backed Review**: Explainer shots requiring exact typography, layered motion, and zero temporal drift route through `quickanim-25d-kit`'s stateless `renderAt(t)` pipeline. All rendered outputs converge in `aigc-review-board` for **HTTP 206 Range** scrubbing and receipt-backed provenance auditing.
 4. **Clean-Room Release Foundation**: `vibe-ship-kit` equips every public repository with zero-dependency hygiene scanning, local `pre-commit` secret blocking, and blank-directory clean-room verification.
 
 ---
 
-## 2. Seven Public Open-Source Repositories
+## 2. Public Repositories (6 Active + 1 Archived Snapshot)
 
-All **7 public repositories** maintained under this studio account:
+All **6 active public repositories** plus **1 archived public snapshot** maintained under this studio account:
 
 | # | Repository | Pipeline Role | Summary & Engineering Highlights | Primary Stack |
 | :--- | :--- | :--- | :--- | :--- |
@@ -73,12 +73,12 @@ All **7 public repositories** maintained under this studio account:
 | 3 | [aigc-review-board](https://github.com/Helilyiaan3126/aigc-review-board) | Director Review & Provenance | Zero-dependency standalone review board with HTTP 206 Range streaming and real asset receipt (`*_receipt.json`) tracing | `Python` (stdlib), Vanilla Web |
 | 4 | [minimax-h3-profile-engine](https://github.com/Helilyiaan3126/minimax-h3-profile-engine) | Declarative Workflow Compiler | Declarative ComfyUI compiler and `17*k+5` frame-grid guard for MiniMax H3 / Krea-2 / MOSS / RelayVSR | `Python`, `ComfyUI`, `MiniMax H3` |
 | 5 | [quickanim-25d-kit](https://github.com/Helilyiaan3126/quickanim-25d-kit) | Deterministic 2.5D Animation Kit | Pure stateless `renderAt(t)` 2.5D layered science explainer animation and mixed-frame-rate HyperFrames rendering kit | `Node.js`, `HTML/CSS/JS`, `HyperFrames` |
-| 6 | [aigc-director-skills](https://github.com/Helilyiaan3126/aigc-director-skills) | Reusable Director Agent Skills | Open-source Agent Skills for storyboards, 2D action choreography, two-stage art direction, and interactive HTML tutorials | `Markdown`, `Python`, `Agent Skills` |
-| 7 | [vibe-ship-kit](https://github.com/Helilyiaan3126/vibe-ship-kit) | Clean-Room Release & Hygiene Kit | Zero-dependency clean-room sanitization, local secret guard, and bilingual release toolkit for indie developers | `Python` (stdlib), `PowerShell`, `gitleaks` |
+| 6 | [vibe-ship-kit](https://github.com/Helilyiaan3126/vibe-ship-kit) | Clean-Room Release & Hygiene Kit | Zero-dependency clean-room sanitization, local secret guard, and bilingual release toolkit for indie developers | `Python` (stdlib), `PowerShell`, `gitleaks` |
+| 7 | [aigc-director-skills](https://github.com/Helilyiaan3126/aigc-director-skills) | **Archived Snapshot** (Historical Skills) | Read-only historical snapshot of open-source storyboards, 2D action choreography, two-stage art direction, and interactive HTML tutorials (archived 2026-12-01) | `Markdown`, `Python`, `Agent Skills` |
 
 ### Where to Start by Goal
 
-- **Decompile reference footage & reverse-compile prompts** → Start with [`mingzhi-director-lab`](https://github.com/Helilyiaan3126/mingzhi-director-lab) and pair it with [`aigc-director-skills`](https://github.com/Helilyiaan3126/aigc-director-skills).
+- **Decompile reference footage & reverse-compile prompts** → Start with [`mingzhi-director-lab`](https://github.com/Helilyiaan3126/mingzhi-director-lab); historical skill packs are preserved in [`aigc-director-skills`](https://github.com/Helilyiaan3126/aigc-director-skills).
 - **Organize shots & guard MiniMax H3 ComfyUI runs** → Use [`aigc-director-workbench`](https://github.com/Helilyiaan3126/aigc-director-workbench) for the canvas and [`minimax-h3-profile-engine`](https://github.com/Helilyiaan3126/minimax-h3-profile-engine) for declarative compilation and `17*k+5` guards.
 - **Render deterministic 2.5D explainers & review by receipt** → Use [`quickanim-25d-kit`](https://github.com/Helilyiaan3126/quickanim-25d-kit) for stateless `renderAt(t)` renders and [`aigc-review-board`](https://github.com/Helilyiaan3126/aigc-review-board) for HTTP 206 playback and provenance auditing.
 - **Ship personal repos cleanly with zero secret leaks** → Drop in [`vibe-ship-kit`](https://github.com/Helilyiaan3126/vibe-ship-kit) for stdlib hygiene scanning and local `pre-commit` blocking.
