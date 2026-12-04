@@ -116,9 +116,9 @@ class ProfileRepoTests(unittest.TestCase):
 
         zh_lines = zh_text.splitlines()
         en_lines = en_text.splitlines()
-        self.assertGreaterEqual(len(zh_lines), 140, f"README.md too short: {len(zh_lines)} lines")
-        self.assertLessEqual(len(zh_lines), 225, f"README.md too long: {len(zh_lines)} lines")
-        self.assertGreaterEqual(len(en_lines), 120, f"README_EN.md too short: {len(en_lines)} lines")
+        self.assertGreaterEqual(len(zh_lines), 70, f"README.md too short: {len(zh_lines)} lines")
+        self.assertLessEqual(len(zh_lines), 180, f"README.md too long: {len(zh_lines)} lines")
+        self.assertGreaterEqual(len(en_lines), 65, f"README_EN.md too short: {len(en_lines)} lines")
 
         for word in BANNED_AI_BUZZWORDS:
             self.assertNotIn(word, zh_text, f"Banned buzzword found in README.md: {word}")

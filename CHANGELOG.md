@@ -2,6 +2,12 @@
 
 本文件按时间倒序记录 `Helilyiaan3126` 公开主页名片仓的结构升级与门禁演进。
 
+## [0.2.1] - 2026-12-05
+
+### Changed
+- 按 `plain` 平实口吻重写 `README.md` 与 `README_EN.md`：删去顶部自夸徽章、口号修饰与过度细化的私人创作细节，统一正字为「何丽连网络文学城」，只留实用说明与清晰导航。
+- 同步收紧 [`tests/test_profile.py`](./tests/test_profile.py) 与 [`AGENTS.md`](./AGENTS.md) 中的篇幅阈值至 70–180 行。
+
 ## [0.2.0] - 2026-12-04
 
 ### Changed

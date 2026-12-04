@@ -6,11 +6,11 @@
 
 ## 一、仓库定位与目录归属
 
-本仓库是 `Helilyiaan3126` 账号（「何丽连网路文学城」工作室）的 **GitHub 公开主页名片仓（PUBLIC）**，`README.md` 会直接渲染在 GitHub 个人主页顶部。
+本仓库是 `Helilyiaan3126` 账号（「何丽连网络文学城」工作室）的 **GitHub 公开主页名片仓（PUBLIC）**，`README.md` 会直接渲染在 GitHub 个人主页顶部。
 
 | 路径 | 职责说明 |
 | :--- | :--- |
-| `README.md` | 简体中文主名片（保持 140–225 行、结构克制、面向内部伙伴且零 AI 空话套话） |
+| `README.md` | 简体中文主名片（保持 70–180 行、平实去油、面向内部伙伴且零 AI 空话套话） |
 | `README_EN.md` | 同步英文对照名片（与中文版保持同等技术深度与 9 个公开仓链接一致） |
 | `tests/test_profile.py` | 零第三方依赖标准库 `unittest`，校验 Mermaid 语法、相对链接、公开仓清单与安检门禁 |
 | `scripts/check_hygiene.py` | 便携零依赖仓库卫生扫描脚本，严禁降低扫描严格度 |
