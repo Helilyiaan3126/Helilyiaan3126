@@ -1,161 +1,157 @@
-# HeLilyian3126 Studio
+# 何丽连网路文学城
 
 [English](./README_EN.md) | **简体中文**
 
-![AIGC Director Tooling](https://img.shields.io/badge/AIGC-Director%20Tooling-1f6feb)
-![Deterministic 2.5D](https://img.shields.io/badge/Animation-Deterministic%202.5D-8957e5)
-![Clean-Room Hygiene](https://img.shields.io/badge/Engineering-Clean--Room%20Hygiene-2ea043)
-![Open-Source Repos](https://img.shields.io/badge/Active%20Public%20Repos-6-0969da)
+![Studio: 何丽连网路文学城](https://img.shields.io/badge/Studio-%E4%BD%95%E4%B8%BD%E8%BF%9E%E7%BD%91%E8%B7%AF%E6%96%87%E5%AD%A6%E5%9F%8E-1f6feb)
+![Flagship: AIGC Director Studio](https://img.shields.io/badge/Flagship-AIGC%20Director%20Studio-8957e5)
+![Core Skills: 6](https://img.shields.io/badge/Core%20Skills-6%20Battle--Tested-2ea043)
+![Public Repos: 8 Active + 1 Archived](https://img.shields.io/badge/Public%20Repos-8%20Active%20%2B%201%20Archived-0969da)
 ![License: MIT](https://img.shields.io/badge/License-MIT-6e7781)
 
-> **工作室定位**：专注 **AIGC（Artificial Intelligence Generated Content，人工智能生成内容）导演工业工具链 × 确定性 2.5D 科普动画 × 洁净室 AI 工程化** 的独立开发者工作室。
+> **主理人开场白**：欢迎来到 **何丽连网路文学城**。这里是我的个人工作台，也是面向内部伙伴日常取用工具、技能和参考样本的总导航站。
 >
-> **核心主张**：把视频生成从“手改节点、玄学抽卡、盲翻目录”变成可复现的片场管线——**先拆结构、再定规格、编译防呆、回执验真、洁净交付**。就像剧组开机前先出分镜台本与场记单一样：拉片反推交给拆解器，帧网格与显存硬约束交给声明式编译器，回放溯源交给审片板，敏感边界交给零依赖安检门禁。
+> **这里放什么**：只放我在长期创作与工程实战里打磨顺手、能直接拿来出活的东西——最新潮、最能打的放在最前面；那些依赖本机环境或按项目单独授权的私有仓库与云端算力地址不挂公开首页，内部需要时直接找我私发即可。
 
 ---
 
 ## 快速导航
 
-- [一、AIGC 创作与工程工具链全景图](#一aigc-创作与工程工具链全景图)
-- [二、公开开源仓导航（6 个活跃 + 1 个已归档快照）](#二公开开源仓导航6-个活跃--1-个已归档快照)
-- [三、四条核心工程准则](#三四条核心工程准则)
-- [四、技术栈速览](#四技术栈速览)
-- [五、本名片仓目录与本地自检](#五本名片仓目录与本地自检)
-- [六、配套文档与协议](#六配套文档与协议)
+- [一、王牌拳头产品（最新潮、直接拿去用）](#一王牌拳头产品最新潮直接拿去用)
+- [二、我的涉猎领域与手头习惯](#二我的涉猎领域与手头习惯)
+- [三、公开仓库全景导航（按最新推荐排序）](#三公开仓库全景导航按最新推荐排序)
+- [四、工作室干活的四条默契](#四工作室干活的四条默契)
+- [五、本主页仓目录、自检与配套文档](#五本主页仓目录自检与配套文档)
 
 ---
 
-## 一、AIGC 创作与工程工具链全景图
+## 一、王牌拳头产品（最新潮、直接拿去用）
+
+下面这两套是目前工作室更新最勤、实战检验最多、推荐内部成员直接作为起手式的王牌入口：
+
+### 1. AIGC 导演制片一体工作台：[`aigc-director-studio`](https://github.com/Helilyiaan3126/aigc-director-studio)
+
+如果你要拍 AIGC 短片、管分镜画布或跑 **MiniMax H3（视频生成模型）**，直接拉这个新仓，不用从头配本机大环境：
+
+- **本地零权重、零 SSH**：Windows 与 macOS 通用。本机装有 Codex 时生图默认走本地内置生图不占云端显卡，生视频与 2K 超分通过纯 HTTP 发往维护好的云端主/备算力实例。
+- **无限画布 + 纯 HTTP 引擎**：集成交互式无限画布工作台、7 工具本地桥接与声明式渲染调度，并发上传自动隔离防串图，拿不到回执绝不盲目双倍扣费重提。
+- **随仓附带现役王牌 `h3` 技能**：自带按官方六段式与三段式语法整理、叠加实测避雷红线的 `h3` 提示词技能，把仓库地址和私发配置交给你的 AI 助手，3 步就能起盘拍片。
+
+### 2. 六大通用核心技能包：[`heli-core-skills`](https://github.com/Helilyiaan3126/heli-core-skills)
+
+工作室日常历练最久、跨项目高频复用的 6 个通用 **Agent Skills（智能体技能规范）**，重点主推三件套内容表达王牌与三条工程护栏：
+
+| 分类 | 技能名称 | 它能帮你干什么 | 为什么最能打 |
+| :--- | :--- | :--- | :--- |
+| **内容表达王牌** | **`plain`** | 纯文字说人话、系统巡检报告与长文去机械腔润色 | 严守“地图先行、大白话进门、高难度终局”；英文缩写首现即译，只删套话不丢真实参数和 ID，绝不擅自出网页 |
+| **内容表达王牌** | **`plain-html`** | 超多维对比、纯文本会议纪要页、群发长图与截图圈注 | 零外部依赖单文件离线 HTML + `1.5x/2x` 群发长图，严格按大卡直览、长文折叠排版，桌面 `1440px` 与手机 `390px` 双端对齐 |
+| **内容表达王牌** | **`audio-html`** | 课程/实操录音（或转写稿）配软件真机截图出互动教程 | 先抽单条知识主线，再做 Base64 内嵌真机子图 + `5–9` 个单键热区点击展开五段式精讲，支持键盘左右翻页导览 |
+| **工程协作护栏** | **`fact-check`** | 查真伪、追根因、横向比价、算终端真实有效成本 | 拒绝拿二手摘要猜答案，必读一手源码和回执；拆清已实测/源码确认/未核实三层边界，有减配必列差异表 |
+| **工程协作护栏** | **`grill-cut`** | 复杂需求开工前 1 轮对齐，或给臃肿方案做减法审查 | 问之前先自己查清已知事实，只留关键分歧一轮拍板；对冗余流程直接给「保留 / 降级 / 砍掉」明确裁决 |
+| **工程协作护栏** | **`handoff`** | 任意时刻冻结进度切新线程，或把项目打包交接给队友 | 严格切分「已验证 vs 未验证」，附上真实文件直链与可整段复制的新线程冷启动提示词，绝不拿临时文件污染仓库 |
+
+---
+
+## 二、我的涉猎领域与手头习惯
+
+何丽连网路文学城听起来像写作基地，实际上是一个把「写作叙事、视觉审美、教学讲透和工程自动化」拧在一起玩的个人实验场。日常主要折腾四个方向：
+
+1. **AIGC 短片导演与审美把关**
+   专注可复现的片场管线而不是盲目抽卡：主攻东方骨相、手绘墨线与纸芝居质感，排斥塑料感和油腻模板脸；从上游拉片拆解、中游无限画布调度、声明式参数编译，到下游带着真实回执的审片复盘，每一步都追求可追溯、好返修。
+2. **亲和向教学与互动 HTML 教程编译**
+   长期打磨科普与软件实操教程，总结出一套「先搭全局地图、再用日常比喻进门、最后不降智推到完整机理」的讲法；同时写了全套离线 HTML 编译器和实机圈注工具，让教程发进群里脱离原目录、断网也能点开看。
+3. **多模型 AI 编排与工作流工程**
+   习惯把不同模型按擅长工种分工（规划、语义精校、审美判断 vs 大体量编码、批量脚本），把高频踩过的坑沉淀成可跨设备挂载的 `SKILL.md` 规范，再用零依赖安检脚本守住底线，不让配置和代码互相打架。
+4. **声音、互动实验与个人折腾副线**
+   工作之外还玩音频转 MIDI 扒谱与练琴伴奏工具、多人网络分轨合奏同步实验、轻量化桌面语音与离线阅读小工具，偶尔写点单机游戏 Mod 管理与高分屏诊断脚本顺手解决生活琐事。
+
+---
+
+## 三、公开仓库全景导航（按最新推荐排序）
+
+下面汇总当前 **8 个活跃公开仓** 与 **1 个已归档历史快照**，最新、最推荐直接上手的排在最前面：
+
+### 工作室能力地图
 
 ```mermaid
 flowchart LR
-    subgraph DIR["AIGC 导演工业主链路"]
+    subgraph TOP["最新主推王牌入口"]
         direction LR
-        MDL["mingzhi-director-lab<br/>(拉片拆解 / 10 块乐高积木 / 提示词反推)"]
-        SKL["aigc-director-skills<br/>(已归档快照 · 通用导演技能)"]
-        WB["aigc-director-workbench<br/>(无限画布导演总控台 / Studio Bridge)"]
-        H3["minimax-h3-profile-engine<br/>(声明式编译 / 17*k+5 帧网格门禁)"]
-        RB["aigc-review-board<br/>(HTTP 206 审片板 / 真实回执溯源)"]
-        MDL --> SKL --> WB --> H3 --> RB
+        STU["aigc-director-studio<br/>(好友版工作台 / 纯HTTP引擎 / h3技能)"]
+        CORE["heli-core-skills<br/>(plain / plain-html / audio-html 等6大技能)"]
     end
 
-    subgraph ANIM["确定性动画旁路"]
-        QA["quickanim-25d-kit<br/>(无状态 renderAt(t) / 2.5D 分层科普动画)"]
+    subgraph PIPE["专业生产与开源组件"]
+        direction LR
+        MDL["mingzhi-director-lab<br/>(拉片拆解 / 提示词反推)"]
+        WB["aigc-director-workbench<br/>(无限画布总控台原型)"]
+        H3["minimax-h3-profile-engine<br/>(声明式编译 / 17*k+5门禁)"]
+        RB["aigc-review-board<br/>(HTTP 206 审片与回执溯源)"]
+        QA["quickanim-25d-kit<br/>(无状态 renderAt(t) 2.5D 动画)"]
     end
 
-    subgraph ENG["洁净工程底座"]
-        VSK["vibe-ship-kit<br/>(洁净室脱敏 / 本地密钥拦截 / 开箱发仓)"]
+    subgraph BASE["发仓安检与历史快照"]
+        direction LR
+        VSK["vibe-ship-kit<br/>(洁净室扫描 / pre-commit 安检)"]
+        ARC["aigc-director-skills<br/>(已归档早期公开技能快照)"]
     end
 
+    STU -. "拆解与编译底层能力" .-> H3
+    MDL --> WB --> H3 --> RB
     QA --> RB
-    VSK -. "脱敏规范与发仓门禁" .-> WB
-    VSK -. "发仓前四重安检" .-> H3
-    VSK -. "公开交付验真" .-> RB
+    CORE -. "工程防线与教程输出" .-> VSK
 ```
 
-### 链路分工一目了然
+### 全量公开仓一览
 
-1. **上游结构拆解与方法沉淀**：先由 `mingzhi-director-lab` 把参考成片拆成可量化的镜头结构与三大引擎提示词；通用分镜、双阶段美术与 2D 动作公开快照保存在已归档的 `aigc-director-skills`（活跃个人技能集已迁入私有单源维护）。
-2. **中游画布调度与编译防呆**：在 `aigc-director-workbench` 无限画布中组织分镜卡片与参考资产，经由 `minimax-h3-profile-engine` 将声明式 Profile（固化参数规格）编译为 ComfyUI（节点式生成工作流引擎）可执行图，上线前用 `17*k+5` 帧网格公式与分辨率门禁做 **Fail-Closed（默认拒绝／宁可拦住也不误放行）** 校验。
-3. **旁路确定性出片与下游回执审片**：需要精确时间轴与文字动效的科普镜头走 `quickanim-25d-kit` 的无状态 `renderAt(t)` 渲染通道（按时间戳确定性求值，无跨帧漂移）；全部视频成品最终汇入 `aigc-review-board`，通过 **HTTP 206 Range（分段流式传输，拖进度条免整片重下）** 播放并按真实回执溯源参数。
-4. **全链路洁净交付底座**：`vibe-ship-kit` 为每个开源仓提供零第三方依赖的脱敏扫描、本地 `pre-commit` 密钥拦截与空白目录盲拆验证模板，确保“代码可复现、隐私零外泄”。
+| 推荐序 | 公开仓库 | 状态 | 核心定位与亮点 | 主要技术栈 |
+| :---: | :--- | :---: | :--- | :--- |
+| 1 | [aigc-director-studio](https://github.com/Helilyiaan3126/aigc-director-studio) | 王牌主推 | **AIGC 导演工作台好友版**：无限画布 + 纯 HTTP 远端 MiniMax H3 引擎 + 官方机械忠实版 `h3` 技能，Win/Mac 开箱即用 | `TypeScript`、`React`、`Python` |
+| 2 | [heli-core-skills](https://github.com/Helilyiaan3126/heli-core-skills) | 王牌主推 | **精选 6 大通用 Agent Skills**：含 `plain`、`plain-html`、`audio-html` 三件套表达王牌，以及 `fact-check`、`grill-cut`、`handoff` | `Markdown`、`Python`、`Agent Skills` |
+| 3 | [mingzhi-director-lab](https://github.com/Helilyiaan3126/mingzhi-director-lab) | 活跃 | **明知分析台**：AIGC 自动拉片拆解、10 块视听乐高结构解剖与多引擎（MiniMax H3 / Seedance）提示词反推 | `Python`、`FastAPI` |
+| 4 | [aigc-director-workbench](https://github.com/Helilyiaan3126/aigc-director-workbench) | 活跃 | **导演无限画布总控台**：基于 `infinite-canvas`（MIT）扩展的本地 Studio Bridge、分镜看板与调度界面 | `TypeScript`、`React`、`Node.js` |
+| 5 | [minimax-h3-profile-engine](https://github.com/Helilyiaan3126/minimax-h3-profile-engine) | 活跃 | **声明式编译与运行引擎**：MiniMax H3 / Krea-2 / MOSS / RelayVSR 编译门禁、`17*k+5` 帧网格校验与云端执行 | `Python`、`ComfyUI`、`MiniMax H3` |
+| 6 | [aigc-review-board](https://github.com/Helilyiaan3126/aigc-review-board) | 活跃 | **零依赖独立审片板**：支持 HTTP 206 Range（分段流式拖拽播放）与真实 `*_receipt.json` 参数溯源 | `Python`（标准库）、原生前端 |
+| 7 | [quickanim-25d-kit](https://github.com/Helilyiaan3126/quickanim-25d-kit) | 活跃 | **确定性 2.5D 科普动画套件**：纯无状态 `renderAt(t)` HTML/CSS/JS 时间轴与 HyperFrames 混合帧率渲染 | `Node.js`、`HTML/CSS/JS`、`HyperFrames` |
+| 8 | [vibe-ship-kit](https://github.com/Helilyiaan3126/vibe-ship-kit) | 活跃 | **洁净室发仓与防泄密工具箱**：零依赖隐私扫描、本地 blocklist 隔离与 `pre-commit` 双拦截模板 | `Python`（标准库）、`PowerShell`、`gitleaks` |
+| 9 | [aigc-director-skills](https://github.com/Helilyiaan3126/aigc-director-skills) | 已归档 | **早期技能历史快照**（只读存档）：早期 5 项开源技能历史版，最新通用技能请用 `heli-core-skills`，最新 H3 请用 `aigc-director-studio` | `Markdown`、`Python`、`Agent Skills` |
 
----
+### 内部成员 5 秒速查：手头要干这事就点这里
 
-## 二、公开开源仓导航（6 个活跃 + 1 个已归档快照）
-
-下表列出当前 **6 个活跃公开开源仓库**与 **1 个已归档公开快照**（按导演生产链路与工程底座归类）：
-
-| 序号 | 公开仓库 | 链路角色 | 核心定位与工程亮点 | 主要技术栈 |
-| :--- | :--- | :--- | :--- | :--- |
-| 1 | [mingzhi-director-lab](https://github.com/Helilyiaan3126/mingzhi-director-lab) | 拉片拆解与反推 | AIGC 全自动拉片拆解、10 块乐高积木解剖与三大提示词反推编译器（MiniMax H3 / Seedance 等多引擎适配） | `Python`、`FastAPI` |
-| 2 | [aigc-director-workbench](https://github.com/Helilyiaan3126/aigc-director-workbench) | 导演无限画布总控台 | 基于 `infinite-canvas`（MIT）扩展的本地 Studio Bridge、分镜看板与 MiniMax H3 调度工作台 | `TypeScript`、`React`、`Node.js` |
-| 3 | [aigc-review-board](https://github.com/Helilyiaan3126/aigc-review-board) | 审片与资产回执溯源 | 零第三方依赖独立导演审片板、HTTP 206 Range 播放与真实资产回执（`*_receipt.json`）溯源 | `Python`（标准库）、原生前端 |
-| 4 | [minimax-h3-profile-engine](https://github.com/Helilyiaan3126/minimax-h3-profile-engine) | 声明式编译与运行引擎 | MiniMax H3 / Krea-2 / MOSS / RelayVSR 声明式 ComfyUI 编译引擎与 `17*k+5` 帧网格门禁 | `Python`、`ComfyUI`、`MiniMax H3` |
-| 5 | [quickanim-25d-kit](https://github.com/Helilyiaan3126/quickanim-25d-kit) | 确定性 2.5D 动画套件 | 纯无状态 `renderAt(t)` 2.5D 分层科普动画与混帧率 HyperFrames 渲染套件 | `Node.js`、`HTML/CSS/JS`、`HyperFrames` |
-| 6 | [vibe-ship-kit](https://github.com/Helilyiaan3126/vibe-ship-kit) | 洁净室发仓与安检底座 | 零依赖个人开发者洁净室脱敏、本地密钥拦截与双语开箱发仓工具箱 | `Python`（标准库）、`PowerShell`、`gitleaks` |
-| 7 | [aigc-director-skills](https://github.com/Helilyiaan3126/aigc-director-skills) | **已归档快照**（技能库历史版本） | 原开源导演分镜、2D 动作、双阶段美术与交互式 HTML 教程 Agent Skills（2026-12-01 已转为只读归档快照） | `Markdown`、`Python`、`Agent Skills` |
-
-### 按你的目标快速切入
-
-- **拆参考片 & 反推多引擎提示词** → 先看 [`mingzhi-director-lab`](https://github.com/Helilyiaan3126/mingzhi-director-lab)，历史公开技能快照可参考已归档的 [`aigc-director-skills`](https://github.com/Helilyiaan3126/aigc-director-skills)。
-- **管分镜资产 & 固化 MiniMax H3 渲染配方** → 画布与任务调度用 [`aigc-director-workbench`](https://github.com/Helilyiaan3126/aigc-director-workbench)，编译防呆与 `17*k+5` 门禁用 [`minimax-h3-profile-engine`](https://github.com/Helilyiaan3126/minimax-h3-profile-engine)。
-- **做可复现 2.5D 科普动画 & 溯源审片** → 无状态时间轴出片看 [`quickanim-25d-kit`](https://github.com/Helilyiaan3126/quickanim-25d-kit)，本地审片与回执核验看 [`aigc-review-board`](https://github.com/Helilyiaan3126/aigc-review-board)。
-- **把个人项目干净脱敏推送到 GitHub** → 直接套用 [`vibe-ship-kit`](https://github.com/Helilyiaan3126/vibe-ship-kit) 的零依赖扫描脚本与本地 `pre-commit` 防泄密钩子。
+- **要连云端直接拍 AIGC 短片 / 用 `h3` 写分镜** → 直接进 [`aigc-director-studio`](https://github.com/Helilyiaan3126/aigc-director-studio)
+- **要写说人话长文 / 出离线 HTML 会议纪要 / 把录音和软件截图编成互动教程** → 直接进 [`heli-core-skills`](https://github.com/Helilyiaan3126/heli-core-skills)
+- **要拆解爆款视频的机位剪辑与反推提示词** → 进 [`mingzhi-director-lab`](https://github.com/Helilyiaan3126/mingzhi-director-lab)
+- **要做带精准时间轴和字幕卡点的 2.5D 科普动画 & 溯源审片** → 看 [`quickanim-25d-kit`](https://github.com/Helilyiaan3126/quickanim-25d-kit) 与 [`aigc-review-board`](https://github.com/Helilyiaan3126/aigc-review-board)
+- **要把个人项目干净脱敏发上 GitHub** → 直接套用 [`vibe-ship-kit`](https://github.com/Helilyiaan3126/vibe-ship-kit)
 
 ---
 
-## 三、四条核心工程准则
+## 四、工作室干活的四条默契
 
 1. **确定性代码守红线，AI 只做高杠杆判断**
-   帧数合法性（`17*k+5`）、路径穿越 containment（目录逃逸拦截）、CSV 公式中和、密钥与本地路径正则扫描一律写成确定性代码与单元测试；绝不把安全边界寄托在“提示词里多写一句注意”。
-2. **规格驱动与编译防呆（Compile Before Run）**
-   拒绝在几十个 ComfyUI 节点上靠肉眼和记忆手改参数。所有调优收敛到版本化的声明式 Profile；参数越界、显存超配或依赖缺失在编译期直接 `Fail-Closed` 拦截，不让脏任务进入昂贵的推理队列。
-3. **真实回执优先（Provenance Over Guesswork）**
-   只认跑出来的真实产物与回执，不认“印象里改过”。成片文件与参数快照、工作流指纹成对落盘，审片时直接按回执复盘与 A/B 对比，把“偶发好片”变成可复制配方。
-4. **洁净室发仓与盲拆复现（Clean-Room First）**
-   源码仓与运行态数据库、密钥、大体积素材物理隔离。每个公开仓都自带零依赖 `scripts/check_hygiene.py` 与离线测试，复制到空白临时目录不依赖本机路径也能直接跑绿。
+   帧网格对齐（`17*k+5`）、目录逃逸拦截、密钥与本机路径扫描全写成零依赖脚本和单测，绝不靠在提示词里写“请你千万注意”碰运气。
+2. **先定规格、编译防呆，再进推理队列**
+   拒绝对着几十个节点手改参数。所有配方固化进声明式 Profile（规格清单），越界与缺失直接 **Fail-Closed（默认拒绝／宁可拦住也不误放行）**。
+3. **只认真实回执，不靠口头印象复盘**
+   成片和参数快照、工作流指纹成对落盘，坏片好片都能直接对照回执找原因，把偶然出的好片变成可复制配方。
+4. **洁净室发仓与盲拆复现**
+   源码仓与本地数据库、媒体文件、密钥物理分开；每个公开仓带齐中文说明和离线单测，复制到空白目录不靠本机路径也能跑绿。
 
 ---
 
-## 四、技术栈速览
-
-| 维度 | 核心技术与工具 | 典型应用场景 |
-| :--- | :--- | :--- |
-| **后端与数据检索** | `Python`、`FastAPI`、`SQLite FTS5`（Full-Text Search 5，SQLite 全文检索引擎） | 拉片反推服务、声明式编译引擎、本地零依赖审片服务、轻量全文索引 |
-| **前端与交互工作台** | `TypeScript`、`React`、`Node.js` | 无限画布导演总控台、Studio Bridge 本地桥接、交互式分镜与审片面板 |
-| **AIGC 与确定性渲染** | `ComfyUI`、`MiniMax H3`、`HyperFrames`（HTML/CSS/JS 确定性帧序列渲染框架） | 声明式工作流编译、关键帧与视频生成、纯函数 `renderAt(t)` 2.5D 科普出片 |
-| **系统自动化与工程底座** | `PowerShell`、`.NET 8`、`unittest`、`gitleaks` | Windows 本地工具链脚本、实时同步与系统工具、洁净室安检与 pre-commit 防泄密 |
-
----
-
-## 五、本名片仓目录与本地自检
-
-本仓库本身采用相同的洁净室自检标准，确保所有公开仓链接、Mermaid 语法与隐私红线持续受单测保护：
-
-```text
-Helilyiaan3126/
-├── README.md                        # GitHub 个人主页中文主名片（本文件）
-├── README_EN.md                     # 同步英文主页名片
-├── tests/
-│   └── test_profile.py              # 标准库 unittest：链接 / Mermaid / 7 仓清单 / 安检门禁自检
-├── scripts/
-│   └── check_hygiene.py             # 便携零依赖仓库卫生与密钥扫描脚本
-├── .github/
-│   ├── PULL_REQUEST_TEMPLATE.md     # 中文 PR 自检清单
-│   └── ci.yml.example               # GitHub Actions 离线 CI 模板（按需启用）
-├── AGENTS.md                        # AI 编程助手协作契约与隐私红线
-├── CONTRIBUTING.md                  # 分支约定、提交规范与提 PR 门禁说明
-├── CHANGELOG.md                     # 版本演进记录
-├── LICENSE                          # MIT License (© 2026 HeLilyian3126)
-└── .gitignore                       # 屏蔽本地运行态、密钥与大体积二进制
-```
-
-### 一键复现与四重自检
+## 五、本主页仓目录、自检与配套文档
 
 ```bash
-# 1. 克隆本名片仓
 git clone https://github.com/Helilyiaan3126/Helilyiaan3126.git
 cd Helilyiaan3126
-
-# 2. 运行标准库自检单测（校验 Mermaid 引号、相对链接、7 个公开仓 URL 与安检门禁）
 python -m unittest discover -s tests -v
-
-# 3. 独立运行便携卫生扫描器（期望 0 issues）
 python scripts/check_hygiene.py --root .
-
-# 4. 可选：使用 gitleaks 做全仓密钥审计（期望 no leaks found）
 gitleaks detect --no-git --source . --redact
 ```
 
----
-
-## 六、配套文档与协议
-
-| 文档 | 用途说明 |
+| 配套文档 | 用途说明 |
 | :--- | :--- |
 | [README_EN.md](./README_EN.md) | 同步英文个人工作室主页名片 |
-| [AGENTS.md](./AGENTS.md) | 面向 AI 编程助手的目录归属、防泄密红线与校验契约 |
-| [CONTRIBUTING.md](./CONTRIBUTING.md) | 协作分支、Conventional Commits 与启用 `.github/ci.yml.example` 指引 |
-| [CHANGELOG.md](./CHANGELOG.md) | 名片仓结构与公开仓矩阵变更记录 |
+| [AGENTS.md](./AGENTS.md) | AI 编程助手协作契约与隐私白名单规则 |
+| [CONTRIBUTING.md](./CONTRIBUTING.md) | 分支规范与启用 `.github/ci.yml.example` 指引 |
+| [CHANGELOG.md](./CHANGELOG.md) | 主页升级与公开仓版本演进记录 |
 | [LICENSE](./LICENSE) | MIT 开源许可协议（`© 2026 HeLilyian3126`） |

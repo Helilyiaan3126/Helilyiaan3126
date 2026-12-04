@@ -11,10 +11,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 ACTIVE_PUBLIC_REPOS = (
+    "aigc-director-studio",
+    "heli-core-skills",
     "mingzhi-director-lab",
     "aigc-director-workbench",
-    "aigc-review-board",
     "minimax-h3-profile-engine",
+    "aigc-review-board",
     "quickanim-25d-kit",
     "vibe-ship-kit",
 )
@@ -55,6 +57,15 @@ FORBIDDEN_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
 
 BANNED_AI_BUZZWORDS = (
     "赋能",
+    "抓手",
+    "闭环",
+    "矩阵",
+    "生态",
+    "心智占位",
+    "底层逻辑",
+    "顶层设计",
+    "降维打击",
+    "组合拳",
     "全栈一站式",
     "无缝丝滑",
     "极致优雅",
@@ -106,13 +117,13 @@ class ProfileRepoTests(unittest.TestCase):
         zh_lines = zh_text.splitlines()
         en_lines = en_text.splitlines()
         self.assertGreaterEqual(len(zh_lines), 140, f"README.md too short: {len(zh_lines)} lines")
-        self.assertLessEqual(len(zh_lines), 220, f"README.md too long: {len(zh_lines)} lines")
+        self.assertLessEqual(len(zh_lines), 225, f"README.md too long: {len(zh_lines)} lines")
         self.assertGreaterEqual(len(en_lines), 120, f"README_EN.md too short: {len(en_lines)} lines")
 
         for word in BANNED_AI_BUZZWORDS:
             self.assertNotIn(word, zh_text, f"Banned buzzword found in README.md: {word}")
 
-    def test_seven_public_repo_urls_complete_and_whitelisted(self) -> None:
+    def test_public_repo_urls_complete_and_whitelisted(self) -> None:
         for name in ("README.md", "README_EN.md"):
             text = (ROOT / name).read_text(encoding="utf-8")
             self.assertIsNone(

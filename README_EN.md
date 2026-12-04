@@ -1,161 +1,133 @@
-# HeLilyian3126 Studio
+# HeLilyian Web Literature City (HeLilyian3126 Studio)
 
 English | [简体中文](./README.md)
 
-![AIGC Director Tooling](https://img.shields.io/badge/AIGC-Director%20Tooling-1f6feb)
-![Deterministic 2.5D](https://img.shields.io/badge/Animation-Deterministic%202.5D-8957e5)
-![Clean-Room Hygiene](https://img.shields.io/badge/Engineering-Clean--Room%20Hygiene-2ea043)
-![Open-Source Repos](https://img.shields.io/badge/Active%20Public%20Repos-6-0969da)
+![Studio: HeLilyian3126](https://img.shields.io/badge/Studio-HeLilyian3126-1f6feb)
+![Flagship: AIGC Director Studio](https://img.shields.io/badge/Flagship-AIGC%20Director%20Studio-8957e5)
+![Core Skills: 6](https://img.shields.io/badge/Core%20Skills-6%20Battle--Tested-2ea043)
+![Public Repos: 8 Active + 1 Archived](https://img.shields.io/badge/Public%20Repos-8%20Active%20%2B%201%20Archived-0969da)
 ![License: MIT](https://img.shields.io/badge/License-MIT-6e7781)
 
-> **Studio Focus**: Independent engineering studio building **AIGC (Artificial Intelligence Generated Content) Director Tooling × Deterministic 2.5D Science Animation × Clean-Room AI Engineering**.
+> **Studio Note**: Welcome to **HeLilyian Web Literature City** — my personal workbench and internal navigation hub for team collaborators.
 >
-> **Core Thesis**: Turn generative video production from manual node tweaking and slot-machine guessing into a reproducible studio pipeline — **decompile structure first, lock declarative specs, compile with fail-closed guards, review by real receipts, and ship from a clean room**. Just as a film set relies on shot lists and slate sheets before cameras roll, structural analysis belongs in decompilers, frame-grid math belongs in deterministic compilers, asset traceability belongs in a review board, and privacy enforcement belongs in zero-dependency hygiene gates.
+> **What lives here**: Only the battle-tested tools, agent skills, and clean-room toolkits that we reach for every week, ordered with the newest flagship releases right up front. Environment-bound private repos and cloud GPU endpoints stay private and are shared directly with team members on request.
 
 ---
 
-## Navigation
+## Quick Navigation
 
-- [1. AIGC Production & Engineering Toolchain Map](#1-aigc-production--engineering-toolchain-map)
-- [2. Public Repositories (6 Active + 1 Archived Snapshot)](#2-public-repositories-6-active--1-archived-snapshot)
-- [3. Four Core Engineering Principles](#3-four-core-engineering-principles)
-- [4. Tech Stack at a Glance](#4-tech-stack-at-a-glance)
-- [5. Profile Repository Layout & Local Self-Check](#5-profile-repository-layout--local-self-check)
-- [6. Companion Docs & License](#6-companion-docs--license)
+- [1. Flagship Picks (Newest & Ready for Team Use)](#1-flagship-picks-newest--ready-for-team-use)
+- [2. Areas of Craft & Personal Interests](#2-areas-of-craft--personal-interests)
+- [3. Public Repository Index (8 Active + 1 Archived)](#3-public-repository-index-8-active--1-archived)
+- [4. Four Working Rules We Stick To](#4-four-working-rules-we-stick-to)
+- [5. Self-Checks & Companion Files](#5-self-checks--companion-files)
 
 ---
 
-## 1. AIGC Production & Engineering Toolchain Map
+## 1. Flagship Picks (Newest & Ready for Team Use)
+
+### 1. All-in-One AIGC Studio: [`aigc-director-studio`](https://github.com/Helilyiaan3126/aigc-director-studio)
+
+The newest turnkey release for shooting AIGC shorts and running **MiniMax H3** workflows across Windows and macOS without wrestling with local model weights or SSH tunnels:
+
+- **Zero Local Weights & Pure-HTTP Execution**: Built-in image generation falls back gracefully when local Codex is present, while video rendering and 2K upscaling route over plain HTTP to dual primary/backup cloud GPU instances.
+- **Infinite Canvas + Safety Guards**: Includes isolated per-job upload subdirectories to avoid asset collisions, strict lock-on polling after job submission to prevent double billing, and UTF-8 enforcement end to end.
+- **Ships with the Official `h3` Skill**: Bundles the canonical MiniMax H3 6-block / 3-block director prompt skill (`h3`) alongside one-command agent deployment docs.
+
+### 2. Six Battle-Tested General Agent Skills: [`heli-core-skills`](https://github.com/Helilyiaan3126/heli-core-skills)
+
+Our most refined, clean-room packaged Markdown skills — led by three flagship communication & tutorial compilers plus three collaboration guardrails:
+
+| Track | Skill | What It Solves | Why It Stands Out |
+| :--- | :--- | :--- | :--- |
+| **Communication Flagship** | **`plain`** | Plain-Chinese technical explanations, scheduled reports, and prose polishing | Map-first pacing without dumbing down; translates acronyms on first mention, keeps exact metrics/IDs, never outputs unrequested HTML |
+| **Communication Flagship** | **`plain-html`** | Multi-row comparisons, plain-text meeting minutes, long group PNGs, and UI callouts | Zero-dependency single-file HTML + `1.5x/2x` PNG export; summary cards upfront with collapsible detail blocks, verified at `1440px` & `390px` |
+| **Communication Flagship** | **`audio-html`** | Course or walkthrough recordings paired with real software screenshots | Distills one clear storyline, embeds Base64 UI crops, and wires `5–9` clickable hotspots into 5-part keyboard-navigable inspector panels |
+| **Workflow Guardrail** | **`fact-check`** | Primary-source verification, bug root-causing, and true effective cost math | Reads raw logs, receipts, and code directly; separates Verified vs Source-Confirmed vs Unverified tiers and always attaches adaptation diffs |
+| **Workflow Guardrail** | **`grill-cut`** | Single-round pre-work alignment and anti-over-engineering audits | Checks local facts before asking; delivers explicit Keep / Downgrade / Cut decisions instead of vague pros-and-cons |
+| **Workflow Guardrail** | **`handoff`** | Lossless thread switching, collaborator onboarding, and clean workspace hygiene | Splits verified vs unverified work strictly, includes exact file links and copy-ready cold-start prompts |
+
+---
+
+## 2. Areas of Craft & Personal Interests
+
+Beyond the studio name, this space connects narrative direction, visual taste, pedagogy, and deterministic software engineering:
+
+1. **AIGC Video Direction & Visual Taste**: Turning generative video into reproducible production pipelines focused on authentic Eastern aesthetics and hand-drawn texture rather than generic plastic templates.
+2. **Approachable Teaching & Offline HTML Compilers**: Translating complex subjects (from competitive biology notes to color grading and editing workflows) using map-first structure, plain analogies, and self-contained interactive HTML guides.
+3. **Multi-Model AI Orchestration & Clean-Room Hygiene**: Splitting planning, semantic review, and heavy coding across specialized models, codifying hard-won lessons into `SKILL.md` packs, and guarding repositories with zero-dependency scanners.
+4. **Audio, Music & Side Tinkering**: Experimenting with audio-to-MIDI transcription, piano accompaniment helpers, networked multi-track ensemble sync, lightweight desktop utilities, and game mod diagnostics.
+
+---
+
+## 3. Public Repository Index (8 Active + 1 Archived)
 
 ```mermaid
 flowchart LR
-    subgraph DIR["AIGC Director Production Spine"]
+    subgraph TOP["Latest Flagship Entry Points"]
         direction LR
-        MDL["mingzhi-director-lab<br/>(Shot Decompiler / 10-Block Breakdown / Prompt Compilers)"]
-        SKL["aigc-director-skills<br/>(Archived Snapshot · Public Skills)"]
-        WB["aigc-director-workbench<br/>(Infinite Canvas Control Room / Studio Bridge)"]
-        H3["minimax-h3-profile-engine<br/>(Declarative Compiler / 17*k+5 Frame Guard)"]
-        RB["aigc-review-board<br/>(HTTP 206 Review Board / Asset Receipts)"]
-        MDL --> SKL --> WB --> H3 --> RB
+        STU["aigc-director-studio<br/>(Studio Workbench / Pure-HTTP Engine / h3 Skill)"]
+        CORE["heli-core-skills<br/>(plain / plain-html / audio-html & 3 Guardrails)"]
     end
 
-    subgraph ANIM["Deterministic Animation Lane"]
-        QA["quickanim-25d-kit<br/>(Stateless renderAt(t) / 2.5D Layered Explainers)"]
+    subgraph PIPE["Specialized Pipelines & Toolkits"]
+        direction LR
+        MDL["mingzhi-director-lab<br/>(Shot Decompiler / Prompt Compilers)"]
+        WB["aigc-director-workbench<br/>(Infinite Canvas Control Plane)"]
+        H3["minimax-h3-profile-engine<br/>(Declarative Profiles / 17*k+5 Gate)"]
+        RB["aigc-review-board<br/>(HTTP 206 Review & Receipt Provenance)"]
+        QA["quickanim-25d-kit<br/>(Stateless renderAt(t) 2.5D Animation)"]
     end
 
-    subgraph ENG["Clean-Room Engineering Base"]
-        VSK["vibe-ship-kit<br/>(Clean-Room Sanitizer / Secret Guard / Release Kit)"]
+    subgraph BASE["Hygiene & Archived Snapshot"]
+        direction LR
+        VSK["vibe-ship-kit<br/>(Clean-Room Scanner / Pre-Commit Hooks)"]
+        ARC["aigc-director-skills<br/>(Archived Early Skill Snapshot)"]
     end
 
+    STU -. "Compilation & Engine Core" .-> H3
+    MDL --> WB --> H3 --> RB
     QA --> RB
-    VSK -. "Hygiene Rules & Release Gates" .-> WB
-    VSK -. "Pre-Push Four-Stage Audit" .-> H3
-    VSK -. "Clean-Room Verification" .-> RB
+    CORE -. "Clean-Room Standards" .-> VSK
 ```
 
-### How the Pieces Connect
-
-1. **Upstream Decompilation & Skill Crystallization**: `mingzhi-director-lab` breaks reference footage down into a 10-block visual anatomy and compiles prompts across multiple video engines, while the historical open-source snapshot of storyboard, two-stage art direction, and 2D action skills remains archived in `aigc-director-skills` (active personal skills are now maintained privately as a single source).
-2. **Midstream Canvas Control & Compile-Time Guards**: `aigc-director-workbench` organizes shot cards and reference assets on an infinite canvas and bridges them to `minimax-h3-profile-engine`, which compiles declarative profiles into ComfyUI workflows under strict **Fail-Closed** checks (such as the `17*k+5` frame-grid rule and resolution guards).
-3. **Deterministic Side Lane & Receipt-Backed Review**: Explainer shots requiring exact typography, layered motion, and zero temporal drift route through `quickanim-25d-kit`'s stateless `renderAt(t)` pipeline. All rendered outputs converge in `aigc-review-board` for **HTTP 206 Range** scrubbing and receipt-backed provenance auditing.
-4. **Clean-Room Release Foundation**: `vibe-ship-kit` equips every public repository with zero-dependency hygiene scanning, local `pre-commit` secret blocking, and blank-directory clean-room verification.
-
----
-
-## 2. Public Repositories (6 Active + 1 Archived Snapshot)
-
-All **6 active public repositories** plus **1 archived public snapshot** maintained under this studio account:
-
-| # | Repository | Pipeline Role | Summary & Engineering Highlights | Primary Stack |
-| :--- | :--- | :--- | :--- | :--- |
-| 1 | [mingzhi-director-lab](https://github.com/Helilyiaan3126/mingzhi-director-lab) | Shot Decompiler & Prompt Compilers | Automated AIGC shot breakdown, 10-block visual anatomy, and multi-engine prompt compilers (MiniMax H3 / Seedance) | `Python`, `FastAPI` |
-| 2 | [aigc-director-workbench](https://github.com/Helilyiaan3126/aigc-director-workbench) | Infinite Canvas Control Room | Director workbench extending `infinite-canvas` (MIT) with local Studio Bridge, shot board views, and MiniMax H3 orchestration | `TypeScript`, `React`, `Node.js` |
-| 3 | [aigc-review-board](https://github.com/Helilyiaan3126/aigc-review-board) | Director Review & Provenance | Zero-dependency standalone review board with HTTP 206 Range streaming and real asset receipt (`*_receipt.json`) tracing | `Python` (stdlib), Vanilla Web |
-| 4 | [minimax-h3-profile-engine](https://github.com/Helilyiaan3126/minimax-h3-profile-engine) | Declarative Workflow Compiler | Declarative ComfyUI compiler and `17*k+5` frame-grid guard for MiniMax H3 / Krea-2 / MOSS / RelayVSR | `Python`, `ComfyUI`, `MiniMax H3` |
-| 5 | [quickanim-25d-kit](https://github.com/Helilyiaan3126/quickanim-25d-kit) | Deterministic 2.5D Animation Kit | Pure stateless `renderAt(t)` 2.5D layered science explainer animation and mixed-frame-rate HyperFrames rendering kit | `Node.js`, `HTML/CSS/JS`, `HyperFrames` |
-| 6 | [vibe-ship-kit](https://github.com/Helilyiaan3126/vibe-ship-kit) | Clean-Room Release & Hygiene Kit | Zero-dependency clean-room sanitization, local secret guard, and bilingual release toolkit for indie developers | `Python` (stdlib), `PowerShell`, `gitleaks` |
-| 7 | [aigc-director-skills](https://github.com/Helilyiaan3126/aigc-director-skills) | **Archived Snapshot** (Historical Skills) | Read-only historical snapshot of open-source storyboards, 2D action choreography, two-stage art direction, and interactive HTML tutorials (archived 2026-12-01) | `Markdown`, `Python`, `Agent Skills` |
-
-### Where to Start by Goal
-
-- **Decompile reference footage & reverse-compile prompts** → Start with [`mingzhi-director-lab`](https://github.com/Helilyiaan3126/mingzhi-director-lab); historical skill packs are preserved in [`aigc-director-skills`](https://github.com/Helilyiaan3126/aigc-director-skills).
-- **Organize shots & guard MiniMax H3 ComfyUI runs** → Use [`aigc-director-workbench`](https://github.com/Helilyiaan3126/aigc-director-workbench) for the canvas and [`minimax-h3-profile-engine`](https://github.com/Helilyiaan3126/minimax-h3-profile-engine) for declarative compilation and `17*k+5` guards.
-- **Render deterministic 2.5D explainers & review by receipt** → Use [`quickanim-25d-kit`](https://github.com/Helilyiaan3126/quickanim-25d-kit) for stateless `renderAt(t)` renders and [`aigc-review-board`](https://github.com/Helilyiaan3126/aigc-review-board) for HTTP 206 playback and provenance auditing.
-- **Ship personal repos cleanly with zero secret leaks** → Drop in [`vibe-ship-kit`](https://github.com/Helilyiaan3126/vibe-ship-kit) for stdlib hygiene scanning and local `pre-commit` blocking.
+| Rank | Public Repository | Status | Core Positioning & Highlights | Tech Stack |
+| :---: | :--- | :---: | :--- | :--- |
+| 1 | [aigc-director-studio](https://github.com/Helilyiaan3126/aigc-director-studio) | Flagship | **Turnkey AIGC Studio (Friend Edition)**: Infinite canvas, pure-HTTP remote MiniMax H3 engine, and bundled `h3` skill | `TypeScript`, `React`, `Python` |
+| 2 | [heli-core-skills](https://github.com/Helilyiaan3126/heli-core-skills) | Flagship | **6 Curated Agent Skills**: `plain`, `plain-html`, `audio-html`, `fact-check`, `grill-cut`, and `handoff` | `Markdown`, `Python`, `Agent Skills` |
+| 3 | [mingzhi-director-lab](https://github.com/Helilyiaan3126/mingzhi-director-lab) | Active | **Shot Decompiler & Workbench**: 10-block visual breakdown and multi-engine prompt compilers (H3 / Seedance) | `Python`, `FastAPI` |
+| 4 | [aigc-director-workbench](https://github.com/Helilyiaan3126/aigc-director-workbench) | Active | **Director Canvas Workbench**: `infinite-canvas` (MIT) extension with local Studio Bridge and shot board views | `TypeScript`, `React`, `Node.js` |
+| 5 | [minimax-h3-profile-engine](https://github.com/Helilyiaan3126/minimax-h3-profile-engine) | Active | **Declarative Profile Compiler**: MiniMax H3 / Krea-2 / MOSS / RelayVSR compiler and `17*k+5` frame-grid validation | `Python`, `ComfyUI`, `MiniMax H3` |
+| 6 | [aigc-review-board](https://github.com/Helilyiaan3126/aigc-review-board) | Active | **Zero-Dependency Review Board**: HTTP 206 Range playback and `*_receipt.json` provenance inspection | `Python` (stdlib), Vanilla JS |
+| 7 | [quickanim-25d-kit](https://github.com/Helilyiaan3126/quickanim-25d-kit) | Active | **Deterministic 2.5D Animation Kit**: Stateless `renderAt(t)` HTML/CSS/JS timelines and HyperFrames rendering | `Node.js`, `HTML/CSS/JS`, `HyperFrames` |
+| 8 | [vibe-ship-kit](https://github.com/Helilyiaan3126/vibe-ship-kit) | Active | **Clean-Room Shipping Toolkit**: Zero-dependency PII/secret scanner, local blocklist isolation, and pre-commit hooks | `Python` (stdlib), `PowerShell`, `gitleaks` |
+| 9 | [aigc-director-skills](https://github.com/Helilyiaan3126/aigc-director-skills) | Archived | **Read-Only Legacy Snapshot**: Early 5-skill collection; superseded by `heli-core-skills` and `aigc-director-studio` (`h3`) | `Markdown`, `Python`, `Agent Skills` |
 
 ---
 
-## 3. Four Core Engineering Principles
+## 4. Four Working Rules We Stick To
 
-1. **Deterministic Code Enforces Hard Invariants; AI Handles High-Leverage Judgment**
-   Frame-grid math (`17*k+5`), path containment against traversal, CSV formula neutralization, and secret/path scanning belong in deterministic code and unit tests — never in hopeful prompt reminders.
-2. **Spec-Driven Compilation Before Execution (Compile Before Run)**
-   Never hand-edit dozens of ComfyUI nodes from memory. Every parameter lives in a versioned declarative profile; invalid frame counts, resolutions, or missing bindings fail closed at compile time before burning GPU cycles.
-3. **Real Receipts Over Guesswork (Provenance First)**
-   Every generated clip pairs with its exact parameter snapshot and workflow receipt. Reviewing and A/B comparing shots traces directly back to verifiable inputs instead of guessing which folder held the lucky render.
-4. **Clean-Room Shipping & Blind-Copy Reproducibility**
-   Source repositories stay strictly separated from runtime databases, credentials, and binary media dumps. Every public repo ships with a stdlib-only `scripts/check_hygiene.py` scanner and offline tests that pass inside an isolated blank temporary directory.
+1. **Deterministic Code Enforces Guardrails**: Frame grids (`17*k+5`), path containment, and secret scans belong in tests and scripts, never in hopeful prompt reminders.
+2. **Compile Before Run**: Versioned declarative profiles fail closed on bad dimensions or missing dependencies before wasting cloud GPU cycles.
+3. **Provenance Over Guesswork**: Every rendered clip stays paired with its exact parameters and workflow fingerprint on disk.
+4. **Clean-Room Verification**: Public repos run standalone in an empty temp directory with zero machine-specific paths or leaked private assets.
 
 ---
 
-## 4. Tech Stack at a Glance
-
-| Domain | Core Technologies | Where It Is Used |
-| :--- | :--- | :--- |
-| **Backend & Search** | `Python`, `FastAPI`, `SQLite FTS5` (Full-Text Search 5) | Shot decompilation APIs, declarative profile compilers, zero-dependency review server, local full-text search |
-| **Frontend & Canvas Tools** | `TypeScript`, `React`, `Node.js` | Infinite-canvas director workbench, local Studio Bridge, interactive storyboard and review views |
-| **AIGC & Deterministic Motion** | `ComfyUI`, `MiniMax H3`, `HyperFrames` | Declarative workflow compilation, keyframe/video generation, pure `renderAt(t)` 2.5D explainer rendering |
-| **Automation & Release Hygiene** | `PowerShell`, `.NET 8`, `unittest`, `gitleaks` | Windows workflow automation, real-time sync tooling, clean-room audits, and local `pre-commit` guards |
-
----
-
-## 5. Profile Repository Layout & Local Self-Check
-
-This profile repository enforces the same clean-room verification bar so links, Mermaid syntax, and privacy boundaries stay guarded by automated tests:
-
-```text
-Helilyiaan3126/
-├── README.md                        # Primary Chinese GitHub profile README
-├── README_EN.md                     # Mirrored English GitHub profile README (this file)
-├── tests/
-│   └── test_profile.py              # Stdlib unittest: links, Mermaid quoting, 7-repo inventory, hygiene gate
-├── scripts/
-│   └── check_hygiene.py             # Portable stdlib-only hygiene & secret scanner
-├── .github/
-│   ├── PULL_REQUEST_TEMPLATE.md     # PR verification checklist
-│   └── ci.yml.example               # GitHub Actions CI template (enable on demand)
-├── AGENTS.md                        # Engineering contract & privacy rules for AI assistants
-├── CONTRIBUTING.md                  # Branching, Conventional Commits & PR verification guide
-├── CHANGELOG.md                     # Release history
-├── LICENSE                          # MIT License (© 2026 HeLilyian3126)
-└── .gitignore                       # Blocks runtime state, credentials & large binaries
-```
-
-### Reproduce & Verify Locally
+## 5. Self-Checks & Companion Files
 
 ```bash
-# 1. Clone this profile repository
 git clone https://github.com/Helilyiaan3126/Helilyiaan3126.git
 cd Helilyiaan3126
-
-# 2. Run stdlib self-check unit tests (Mermaid quoting, relative links, 7 public URLs, hygiene gate)
 python -m unittest discover -s tests -v
-
-# 3. Run the portable repository hygiene scanner (expect 0 issues)
 python scripts/check_hygiene.py --root .
-
-# 4. Optional: audit the workspace with gitleaks (expect no leaks found)
 gitleaks detect --no-git --source . --redact
 ```
 
----
-
-## 6. Companion Docs & License
-
-| Document | Purpose |
+| File | Purpose |
 | :--- | :--- |
-| [README.md](./README.md) | Primary Chinese GitHub profile README |
-| [AGENTS.md](./AGENTS.md) | AI coding assistant contract, privacy boundaries & verification commands |
-| [CONTRIBUTING.md](./CONTRIBUTING.md) | Contribution workflow, commit conventions & enabling `.github/ci.yml.example` |
-| [CHANGELOG.md](./CHANGELOG.md) | Profile structure & public repository matrix changelog |
+| [README.md](./README.md) | Primary Simplified Chinese studio profile |
+| [AGENTS.md](./AGENTS.md) | AI assistant contract, allowlist & red lines |
+| [CONTRIBUTING.md](./CONTRIBUTING.md) | Branching, commits & enabling `.github/ci.yml.example` |
+| [CHANGELOG.md](./CHANGELOG.md) | Profile release notes |
 | [LICENSE](./LICENSE) | MIT License (`© 2026 HeLilyian3126`) |

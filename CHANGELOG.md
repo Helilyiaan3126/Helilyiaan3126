@@ -2,6 +2,14 @@
 
 本文件按时间倒序记录 `Helilyiaan3126` 公开主页名片仓的结构升级与门禁演进。
 
+## [0.2.0] - 2026-12-04
+
+### Changed
+- 工作室主页正式定名为 **何丽连网路文学城**，整体调性转向更个人化、面向内部成员的高频工具与技能导航。
+- 重点置顶两大最新王牌产品：[`aigc-director-studio`](https://github.com/Helilyiaan3126/aigc-director-studio)（好友版 AIGC 导演工作台 + 纯 HTTP 引擎 + 官方 `h3` 技能）与 [`heli-core-skills`](https://github.com/Helilyiaan3126/heli-core-skills)（重点主推 `plain`、`plain-html`、`audio-html`，附 `fact-check`、`grill-cut`、`handoff`）。
+- 增补“我的涉猎领域与手头习惯”版块（覆盖 AIGC 导演、教学与互动 HTML 编译、多模型 AI 编排与音频/兴趣副线，严格脱敏）。
+- 将公开仓清单扩展至 **8 个活跃公开仓 + 1 个已归档历史快照**，同步更新 [`README_EN.md`](./README_EN.md)、[`AGENTS.md`](./AGENTS.md) 与 [`tests/test_profile.py`](./tests/test_profile.py) 白名单与 AI 套话门禁。
+
 ## [0.1.1] - 2026-12-01
 
 ### Changed
