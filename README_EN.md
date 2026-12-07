@@ -10,18 +10,18 @@ Only public, ready-to-clone repositories are listed here, with the most active o
 
 ## Start Here
 
-### 1. [aigc-director-studio](https://github.com/Helilyiaan3126/aigc-director-studio) — AIGC Director Studio (Friend Edition)
+### 1. [aigc-director-studio](https://github.com/Helilyiaan3126/aigc-director-studio) — AIGC Director Studio (v1.0, Friend & Local GPU)
 
 If you want to manage storyboards or run **MiniMax H3** video workflows without downloading local weights or configuring SSH, start with this repo.
 
-It bundles an infinite-canvas UI, a local bridge, and a plain-HTTP remote scheduler for Windows and macOS. When Codex is installed locally, image generation stays local while video rendering and 2K upscaling go over HTTP to primary/backup cloud instances with isolated job folders and duplicate-submission guards. The active `h3` prompt skill is included directly in the repo.
+It bundles a Canvas v2 UI, a local bridge, and a plain-HTTP remote scheduler for Windows and macOS. When Codex is installed locally, image generation stays local while video rendering converges on 9 core workflows (U32 multi-ref, Tela turbo multi-ref, Tela turbo FL2VA across 480P/768P/1080P) plus 3 utility workflows routed through a unified cloud 6006 gateway; turning on `FEATURE_LOCAL_GPU` switches the same menu to local GPUs. The active `h3` prompt skill (v2.1) is included in the repo.
 
-### 2. [heli-core-skills](https://github.com/Helilyiaan3126/heli-core-skills) — Six Everyday Agent Skills
+### 2. [heli-core-skills](https://github.com/Helilyiaan3126/heli-core-skills) — Six Everyday Agent Skills (v0.2)
 
 Six cleaned-up Markdown skills refined through daily use. The three we reach for most often:
 
-- **`plain`**: Turns dense technical reports, system checks, and explanations into clear, readable Chinese Markdown without losing exact numbers or IDs, and without generating unrequested HTML.
-- **`plain-html`**: Compiles large comparisons, plain-text meeting transcripts, or study notes into zero-dependency single-file offline HTML, shareable long PNGs, or annotated screenshots.
+- **`plain`** (v2.2): Turns dense technical reports, engineering review updates, formal internal reports, and public READMEs into clear Chinese Markdown without editing residue or unrequested HTML.
+- **`plain-html`** (v6.1): Compiles comparisons, non-technical progress showcases, beginner guides, playbook cards, or plain-text meeting transcripts into zero-dependency single-file offline HTML, shareable long PNGs, or annotated screenshots.
 - **`audio-html`**: Turns course or walkthrough recordings paired with real software screenshots into self-contained interactive HTML tutorials with clickable UI hotspots and step-by-step cards.
 
 Three workflow helpers are packaged alongside them:
@@ -42,33 +42,35 @@ Outside that, I tinker with **multi-model AI workflows, pre-commit privacy scann
 
 ---
 
-## Public Repository Index (8 Active + 1 Archived)
+## Public Repository Index (9 Active + 1 Archived)
 
 | Repository | Summary | Stack |
 | :--- | :--- | :--- |
-| [aigc-director-studio](https://github.com/Helilyiaan3126/aigc-director-studio) | Friend Edition AIGC studio: infinite canvas, plain-HTTP remote MiniMax H3 engine, and bundled `h3` skill | `TypeScript`, `React`, `Python` |
-| [heli-core-skills](https://github.com/Helilyiaan3126/heli-core-skills) | 6 general Agent Skills: `plain`, `plain-html`, `audio-html`, `fact-check`, `grill-cut`, `handoff` | `Markdown`, `Python` |
+| [aigc-director-studio](https://github.com/Helilyiaan3126/aigc-director-studio) | AIGC Director Studio v1.0: Canvas v2, 9+3 workflows, cloud 6006 gateway, optional local GPU switch, and `h3` v2.1 skill | `TypeScript`, `React`, `Python` |
+| [heli-core-skills](https://github.com/Helilyiaan3126/heli-core-skills) | 6 general Agent Skills (v0.2): `plain`, `plain-html`, `audio-html`, `fact-check`, `grill-cut`, `handoff` | `Markdown`, `Python` |
+| [beat-bridge-studio](https://github.com/Helilyiaan3126/beat-bridge-studio) | Natural-language rhythm briefs + zero-SDK virtual-clock browser capture + FluidSynth MIDI synth and multi-act assembly | `Python`, `Node.js`, `HTML/Canvas` |
 | [mingzhi-director-lab](https://github.com/Helilyiaan3126/mingzhi-director-lab) | Shot decompiler, 10-block visual breakdown, and multi-engine prompt compilers | `Python`, `FastAPI` |
 | [aigc-director-workbench](https://github.com/Helilyiaan3126/aigc-director-workbench) | Local infinite-canvas workbench extending `infinite-canvas` (MIT) with Studio Bridge | `TypeScript`, `React`, `Node.js` |
-| [minimax-h3-profile-engine](https://github.com/Helilyiaan3126/minimax-h3-profile-engine) | Declarative profile compiler, `17*k+5` frame-grid check, and local/cloud execution engine | `Python`, `ComfyUI` |
-| [aigc-review-board](https://github.com/Helilyiaan3126/aigc-review-board) | Zero-dependency review board with HTTP 206 Range playback and `*_receipt.json` provenance | `Python` (stdlib), Vanilla JS |
-| [quickanim-25d-kit](https://github.com/Helilyiaan3126/quickanim-25d-kit) | Deterministic 2.5D layered animation kit built on stateless `renderAt(t)` and HyperFrames | `Node.js`, `HTML/CSS/JS` |
+| [minimax-h3-profile-engine](https://github.com/Helilyiaan3126/minimax-h3-profile-engine) | Declarative profile compiler, `17*k+5` frame-grid check, cloud provenance receipts, and per-batch AutoDL reuse | `Python`, `ComfyUI` |
+| [aigc-review-board](https://github.com/Helilyiaan3126/aigc-review-board) | Zero-dependency review board with HTTP 206 playback, SHA-256 move preservation, stale-ref flags, and A/B recipe diff | `Python` (stdlib), Vanilla JS |
+| [quickanim-25d-kit](https://github.com/Helilyiaan3126/quickanim-25d-kit) | Deterministic 2.5D layered animation kit with linear-light cutouts, frame-hash jitter, and shared `cues.json` | `Node.js`, `HTML/CSS/JS` |
 | [vibe-ship-kit](https://github.com/Helilyiaan3126/vibe-ship-kit) | Zero-dependency pre-publish hygiene scanner, local blocklist isolation, and `pre-commit` hooks | `Python`, `PowerShell`, `gitleaks` |
 | [aigc-director-skills](https://github.com/Helilyiaan3126/aigc-director-skills) | **Archived snapshot**: early 5-skill collection, superseded by `heli-core-skills` and `aigc-director-studio` | `Markdown`, `Python` |
 
 ```mermaid
 flowchart LR
     subgraph ENTRY["Main Entry Points"]
-        STU["aigc-director-studio<br/>(Workbench / HTTP Engine / h3 Skill)"]
+        STU["aigc-director-studio<br/>(Workbench / 9+3 Engine / h3 Skill)"]
         CORE["heli-core-skills<br/>(plain / plain-html / audio-html & 3 Helpers)"]
     end
 
     subgraph MODULES["Standalone Modules"]
         MDL["mingzhi-director-lab<br/>(Shot Decompiler / Compilers)"]
         WB["aigc-director-workbench<br/>(Canvas Layer)"]
-        H3["minimax-h3-profile-engine<br/>(Profile Compiler / Grid Gate)"]
-        RB["aigc-review-board<br/>(Review & Receipts)"]
-        QA["quickanim-25d-kit<br/>(2.5D Timeline Kit)"]
+        H3["minimax-h3-profile-engine<br/>(Profile Compiler / Provenance)"]
+        RB["aigc-review-board<br/>(Review & Recipe Diff)"]
+        QA["quickanim-25d-kit<br/>(2.5D Linear-Light Kit)"]
+        BBS["beat-bridge-studio<br/>(Zero-SDK Capture / MIDI Synth)"]
     end
 
     subgraph MISC["Hygiene & Archive"]
@@ -79,6 +81,7 @@ flowchart LR
     STU -. "Compilation & Engine" .-> H3
     MDL --> WB --> H3 --> RB
     QA --> RB
+    BBS --> RB
 ```
 
 ---
