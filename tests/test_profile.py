@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 ACTIVE_PUBLIC_REPOS = (
     "aigc-director-studio",
     "heli-core-skills",
+    "beat-bridge-studio",
     "mingzhi-director-lab",
     "aigc-director-workbench",
     "minimax-h3-profile-engine",

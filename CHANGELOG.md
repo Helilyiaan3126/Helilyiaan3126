@@ -2,6 +2,17 @@
 
 本文件按时间倒序记录 `Helilyiaan3126` 公开主页名片仓的结构升级与门禁演进。
 
+## [0.3.0] - 2026-12-07
+
+### Added
+- 公开仓库导航新增 [`beat-bridge-studio`](https://github.com/Helilyiaan3126/beat-bridge-studio)（节拍桥接工坊：自然语言节奏案 + 零 SDK 虚拟时钟网页录屏 + FluidSynth MIDI 母带与分幕合流工具），公开仓列表更新为 **9 个活跃 + 1 个已归档**，同步扩展 Mermaid 配合图与 [`tests/test_profile.py`](./tests/test_profile.py) 白名单。
+
+### Changed
+- 同步更新各活跃公开仓的最新进展说明：
+  - `aigc-director-studio`：更新至 `v1.0`（画布 v2、9+3 统一工作流、云端 6006 边车网关、可选 `FEATURE_LOCAL_GPU` 本机显卡开关与 `h3` v2.1 技能）。
+  - `heli-core-skills`：更新至 `v0.2`（`plain` v2.2 与 `plain-html` v6.1 脱敏同步）。
+  - `minimax-h3-profile-engine`、`aigc-review-board`、`quickanim-25d-kit`：同步各自合入的新能力（云端回执溯源与同批 AutoDL 复用、挪位保留审片与双画面配方对比、线性光抠图与共享 `cues.json`）。
+
 ## [0.2.1] - 2026-12-05
 
 ### Changed

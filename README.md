@@ -10,18 +10,18 @@
 
 ## 最近常用，直接从这两个开始
 
-### 1. [aigc-director-studio](https://github.com/Helilyiaan3126/aigc-director-studio) — AIGC 导演工作台（好友版）
+### 1. [aigc-director-studio](https://github.com/Helilyiaan3126/aigc-director-studio) — AIGC 导演工作台（v1.0，好友/本机双模）
 
-如果你要画分镜、管素材或者跑 **MiniMax H3（视频生成模型）**，直接用这个仓库就行，不用在本机折腾几十 G 的模型权重和 SSH。
+如果你要画分镜、管素材或者跑 **MiniMax H3（视频生成模型）**，直接用这个仓库就行，平时不用在本机折腾几十 G 的模型权重和 SSH。
 
-它把无限画布界面、本地桥接和纯 HTTP（超文本传输协议）远端调度包在一起，Windows 和 macOS 都能跑。本机有 Codex 时生图默认走本地，生视频和 2K 超分走纯 HTTP 发往云端主备实例，内置了并发隔离和防重复提交。仓库里也自带现役的 `h3` 提示词技能，把仓库和私发的云端地址一起交给你的 AI 助手，按说明三步就能用起来。
+它把画布 v2 界面、本地桥接和纯 HTTP（超文本传输协议）远端调度包在一起，Windows 和 macOS 都能跑。本机有 Codex 时生图默认走本地，视频生成统一收敛为 9 套主力工作流（U32 多图、Tela 极速多图、Tela 极速首尾帧各 480P/768P/1080P）加 3 套辅助件，经云端 6006 边车网关按需开关机；本机配齐显卡时打开 `FEATURE_LOCAL_GPU` 即可在同一套菜单里切本机跑片。仓库内自带现役的 `h3` 提示词技能（已同步至 v2.1）。
 
-### 2. [heli-core-skills](https://github.com/Helilyiaan3126/heli-core-skills) — 平时改得最多的 6 个通用技能
+### 2. [heli-core-skills](https://github.com/Helilyiaan3126/heli-core-skills) — 平时改得最多的 6 个通用技能（v0.2）
 
 这 6 个 **Agent Skills（智能体技能规范）** 都是日常干活反复改出来的，去掉本机依赖后放出来方便大家直接挂进自己的 AI 助手。最常用的是前面三个：
 
-- **`plain`**：让 AI 用自然顺口的中文把复杂东西讲清楚。适合长技术报告、系统巡检和架构说明，英文缩写首次出现顺手翻成中文，保留原始数据和编号，只输出纯文字，不擅自多出网页或图片。
-- **`plain-html`**：把多维度对比、纯文本会议转写或复习材料整理成零外部依赖的单文件离线 HTML（网页文件），也支持导出群发长图和在截图上圈注按钮位置。文件发到哪儿双击都能直接打开。
+- **`plain`**（v2.2）：让 AI 用自然顺口的中文把复杂东西讲清楚。适合长技术报告、工程改动拍板汇报、正式内部汇报与对外 README，英文缩写首次出现顺手翻成中文，清零加工留痕且严守事实边界，只输出纯文字，不擅自多出网页或图片。
+- **`plain-html`**（v6.1）：把多维度对比、项目进度展示、纯小白上手教程、实战手卡或纯文本会议转写整理成零外部依赖的单文件离线 HTML（网页文件），也支持导出群发长图和在截图上圈注按钮位置。文件发到哪儿双击都能直接打开。
 - **`audio-html`**：给带软件界面截图的实操课录音用。把口语转写稿理成一条清晰主线，把真机截图内嵌进单文件 HTML，做成可以点开看局部特写和分步精讲的互动教程。
 
 另外三个顺手附在一起，用来减少协作返工：
@@ -44,19 +44,20 @@
 
 ---
 
-## 公开仓库导航（8 个活跃 + 1 个已归档）
+## 公开仓库导航（9 个活跃 + 1 个已归档）
 
 按更新频率和推荐顺序排好，点名称直达：
 
 | 仓库 | 说明 | 主要技术 |
 | :--- | :--- | :--- |
-| [aigc-director-studio](https://github.com/Helilyiaan3126/aigc-director-studio) | 好友版 AIGC 导演工作台 + 纯 HTTP 远端 MiniMax H3 引擎 + `h3` 提示词技能（首选入口） | `TypeScript`、`React`、`Python` |
-| [heli-core-skills](https://github.com/Helilyiaan3126/heli-core-skills) | 6 个通用 Agent Skills：`plain`、`plain-html`、`audio-html`、`fact-check`、`grill-cut`、`handoff` | `Markdown`、`Python` |
+| [aigc-director-studio](https://github.com/Helilyiaan3126/aigc-director-studio) | AIGC 导演工作台 v1.0：画布 v2、9+3 统一工作流、云端 6006 边车网关、可选本机显卡开关与 `h3` v2.1 技能 | `TypeScript`、`React`、`Python` |
+| [heli-core-skills](https://github.com/Helilyiaan3126/heli-core-skills) | 6 个通用 Agent Skills（v0.2）：`plain`、`plain-html`、`audio-html`、`fact-check`、`grill-cut`、`handoff` | `Markdown`、`Python` |
+| [beat-bridge-studio](https://github.com/Helilyiaan3126/beat-bridge-studio) | 节拍桥接工坊：自然语言节奏案 + 零 SDK 虚拟时钟网页录屏 + FluidSynth MIDI 母带与分幕合流工具 | `Python`、`Node.js`、`HTML/Canvas` |
 | [mingzhi-director-lab](https://github.com/Helilyiaan3126/mingzhi-director-lab) | 明知分析台：视频拉片拆解、10 块视听结构分析与多引擎提示词反推 | `Python`、`FastAPI` |
 | [aigc-director-workbench](https://github.com/Helilyiaan3126/aigc-director-workbench) | 基于 `infinite-canvas`（MIT）扩展的本地无限画布工作台与分镜看板 | `TypeScript`、`React`、`Node.js` |
-| [minimax-h3-profile-engine](https://github.com/Helilyiaan3126/minimax-h3-profile-engine) | MiniMax H3 等工作流的声明式 Profile（固化参数配置）编译、`17*k+5` 帧网格校验与云端执行 | `Python`、`ComfyUI` |
-| [aigc-review-board](https://github.com/Helilyiaan3126/aigc-review-board) | 零第三方依赖独立审片板：HTTP 206 分段拖动播放与 `*_receipt.json` 参数溯源 | `Python`（标准库）、原生前端 |
-| [quickanim-25d-kit](https://github.com/Helilyiaan3126/quickanim-25d-kit) | 基于无状态 `renderAt(t)` 时间轴和 HyperFrames 的 2.5D 分层动画工具包 | `Node.js`、`HTML/CSS/JS` |
+| [minimax-h3-profile-engine](https://github.com/Helilyiaan3126/minimax-h3-profile-engine) | MiniMax H3 声明式 Profile 编译、`17*k+5` 帧网格校验、云端回执溯源与同批 AutoDL 实例复用 | `Python`、`ComfyUI` |
+| [aigc-review-board](https://github.com/Helilyiaan3126/aigc-review-board) | 零第三方依赖独立审片板：HTTP 206 分段拖动播放、挪位保留审片记录、失效回执标红与双画面配方对比 | `Python`（标准库）、原生前端 |
+| [quickanim-25d-kit](https://github.com/Helilyiaan3126/quickanim-25d-kit) | 基于无状态 `renderAt(t)`、线性光抠图与共享时间轴 `cues.json` 的 2.5D 分层动画工具包 | `Node.js`、`HTML/CSS/JS` |
 | [vibe-ship-kit](https://github.com/Helilyiaan3126/vibe-ship-kit) | 发仓前本地脱敏与密钥扫描工具箱，带零依赖脚本、本地屏蔽名单隔离和 `pre-commit` 钩子 | `Python`、`PowerShell`、`gitleaks` |
 | [aigc-director-skills](https://github.com/Helilyiaan3126/aigc-director-skills) | **已归档快照**：早期 5 个公开技能的只读存档，新版请改用 `heli-core-skills` 与 `aigc-director-studio` | `Markdown`、`Python` |
 
@@ -65,16 +66,17 @@
 ```mermaid
 flowchart LR
     subgraph ENTRY["常用入口"]
-        STU["aigc-director-studio<br/>(工作台 / 纯HTTP引擎 / h3技能)"]
+        STU["aigc-director-studio<br/>(工作台 / 9+3 引擎 / h3技能)"]
         CORE["heli-core-skills<br/>(plain / plain-html / audio-html 等6个技能)"]
     end
 
     subgraph MODULES["单独拆出的工具"]
         MDL["mingzhi-director-lab<br/>(拉片拆解 / 提示词反推)"]
         WB["aigc-director-workbench<br/>(无限画布底层)"]
-        H3["minimax-h3-profile-engine<br/>(声明式编译 / 帧网格校验)"]
-        RB["aigc-review-board<br/>(审片板 / 回执溯源)"]
-        QA["quickanim-25d-kit<br/>(2.5D 时间轴动画)"]
+        H3["minimax-h3-profile-engine<br/>(声明式编译 / 回执溯源)"]
+        RB["aigc-review-board<br/>(审片板 / 配方对比)"]
+        QA["quickanim-25d-kit<br/>(2.5D 线性光时间轴)"]
+        BBS["beat-bridge-studio<br/>(零SDK虚拟时钟 / MIDI配乐)"]
     end
 
     subgraph MISC["发仓与归档"]
@@ -85,6 +87,7 @@ flowchart LR
     STU -. "底层编译与执行" .-> H3
     MDL --> WB --> H3 --> RB
     QA --> RB
+    BBS --> RB
 ```
 
 ---
