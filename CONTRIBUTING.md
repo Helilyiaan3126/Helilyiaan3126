@@ -31,7 +31,7 @@ gitleaks detect --no-git --source . --redact
 ```
 
 额外人工复核项：
-1. `README.md` 与 `README_EN.md` 保持同步，且 `README.md` 篇幅控制在 140–220 行之间。
+1. `README.md` 与 `README_EN.md` 保持同步，且 `README.md` 篇幅控制在 70–180 行之间（`README_EN.md` 为 65–180 行）。
 2. 仅链接已确认 `PUBLIC` 的开源仓库，不引入任何私有仓库名称或本机绝对路径。
 3. 所有含括号 `()`、斜杠 `/` 或 `<br/>` 的 Mermaid 节点均已使用英文双引号包裹。
 

@@ -57,6 +57,8 @@ Outside that, I tinker with **multi-model AI workflows, pre-commit privacy scann
 | [vibe-ship-kit](https://github.com/Helilyiaan3126/vibe-ship-kit) | Zero-dependency pre-publish hygiene scanner, local blocklist isolation, and `pre-commit` hooks | `Python`, `PowerShell`, `gitleaks` |
 | [aigc-director-skills](https://github.com/Helilyiaan3126/aigc-director-skills) | **Archived snapshot**: early 5-skill collection, superseded by `heli-core-skills` and `aigc-director-studio` | `Markdown`, `Python` |
 
+### How the Tools Fit Together
+
 ```mermaid
 flowchart LR
     subgraph ENTRY["Main Entry Points"]

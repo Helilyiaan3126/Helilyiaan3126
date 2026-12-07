@@ -5,6 +5,7 @@ from __future__ import annotations
 import re
 import subprocess
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -50,10 +51,31 @@ FORBIDDEN_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
     ("local_hostname", re.compile(r"DESKTOP-[A-Z0-9]+")),
     ("tailscale_ip_or_domain", re.compile(r"(?i)(?:\b100\.(?:6[4-9]|[7-9]\d|1[01]\d|12[0-7])\.\d{1,3}\.\d{1,3}\b|[a-z0-9.-]+\.ts\.net\b)")),
     ("token_github_classic", re.compile(r"\bghp_[A-Za-z0-9]{20,}\b")),
+    ("token_github_oauth", re.compile(r"\bgho_[A-Za-z0-9]{20,}\b")),
     ("token_github_pat", re.compile(r"\bgithub_pat_[A-Za-z0-9_]{20,}\b")),
     ("token_huggingface", re.compile(r"\bhf_[A-Za-z0-9]{20,}\b")),
-    ("token_openai_like", re.compile(r"\bsk-[A-Za-z0-9]{16,}\b")),
+    ("token_openai_like", re.compile(r"\bsk-(?:proj-[A-Za-z0-9_-]{20,}|[A-Za-z0-9]{16,})\b")),
+    ("token_anthropic", re.compile(r"\bsk-ant-[A-Za-z0-9_-]{20,}\b")),
+    ("token_aws_access_key", re.compile(r"\b(?:AKIA|ASIA)[0-9A-Z]{16}\b")),
     ("private_key_header", re.compile(r"BEGIN [A-Z ]+ PRIVATE KEY")),
+)
+
+EXPECTED_CORE_SKILLS = (
+    "plain",
+    "plain-html",
+    "audio-html",
+    "fact-check",
+    "grill-cut",
+    "handoff",
+)
+
+BANNED_EN_BUZZWORDS = (
+    "one-stop",
+    "seamless",
+    "empower",
+    "game-changer",
+    "revolutionary",
+    "synergy",
 )
 
 BANNED_AI_BUZZWORDS = (
@@ -120,9 +142,18 @@ class ProfileRepoTests(unittest.TestCase):
         self.assertGreaterEqual(len(zh_lines), 70, f"README.md too short: {len(zh_lines)} lines")
         self.assertLessEqual(len(zh_lines), 180, f"README.md too long: {len(zh_lines)} lines")
         self.assertGreaterEqual(len(en_lines), 65, f"README_EN.md too short: {len(en_lines)} lines")
+        self.assertLessEqual(len(en_lines), 180, f"README_EN.md too long: {len(en_lines)} lines")
 
         for word in BANNED_AI_BUZZWORDS:
             self.assertNotIn(word, zh_text, f"Banned buzzword found in README.md: {word}")
+
+        en_lower = en_text.lower()
+        for word in BANNED_EN_BUZZWORDS:
+            self.assertNotIn(word, en_lower, f"Banned buzzword found in README_EN.md: {word}")
+
+        for text_name, text in (("README.md", zh_text), ("README_EN.md", en_text)):
+            for skill in EXPECTED_CORE_SKILLS + ("h3",):
+                self.assertIn(f"`{skill}`", text, f"Missing skill `{skill}` in {text_name}")
 
     def test_public_repo_urls_complete_and_whitelisted(self) -> None:
         for name in ("README.md", "README_EN.md"):
@@ -134,6 +165,24 @@ class ProfileRepoTests(unittest.TestCase):
             for repo in PUBLIC_REPOS:
                 expected_url = f"https://github.com/Helilyiaan3126/{repo}"
                 self.assertIn(expected_url, text, f"Missing public repo URL in {name}: {expected_url}")
+
+        zh_text = (ROOT / "README.md").read_text(encoding="utf-8")
+        en_text = (ROOT / "README_EN.md").read_text(encoding="utf-8")
+        self.assertIn(
+            f"{len(ACTIVE_PUBLIC_REPOS)} 个活跃 + {len(ARCHIVED_PUBLIC_REPOS)} 个已归档",
+            zh_text,
+            "README.md active/archived repo count mismatch",
+        )
+        self.assertIn(
+            f"{len(ACTIVE_PUBLIC_REPOS)} Active + {len(ARCHIVED_PUBLIC_REPOS)} Archived",
+            en_text,
+            "README_EN.md active/archived repo count mismatch",
+        )
+        for archived_repo in ARCHIVED_PUBLIC_REPOS:
+            zh_line = next((line for line in zh_text.splitlines() if f"[{archived_repo}]" in line), "")
+            en_line = next((line for line in en_text.splitlines() if f"[{archived_repo}]" in line), "")
+            self.assertIn("已归档", zh_line, f"README.md missing archive notice for {archived_repo}")
+            self.assertIn("Archived", en_line, f"README_EN.md missing archive notice for {archived_repo}")
 
         for md_file in _iter_markdown_files():
             text = md_file.read_text(encoding="utf-8")
@@ -242,6 +291,30 @@ class ProfileRepoTests(unittest.TestCase):
             f"check_hygiene.py failed (rc={proc.returncode}):\nSTDOUT:\n{proc.stdout}\nSTDERR:\n{proc.stderr}",
         )
         self.assertIn("0 issues", proc.stdout)
+
+    def test_check_hygiene_script_catches_modern_tokens_and_paths(self) -> None:
+        script = ROOT / "scripts" / "check_hygiene.py"
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_root = Path(tmp)
+            proj_token = "sk-" + "proj-" + "aB3dE5fG7hJ9kL1mN3pQ5rS7"
+            ant_token = "sk-" + "ant-" + "api03-aB3dE5fG7hJ9kL1mN3pQ5rS7"
+            win_path = "C:" + chr(92) + "Users" + chr(92) + "demo" + chr(92) + "secret.txt"
+            (tmp_root / "leak.txt").write_text(
+                f"{proj_token}\n{ant_token}\n{win_path}\n",
+                encoding="utf-8",
+            )
+            proc = subprocess.run(
+                [sys.executable, str(script), "--root", str(tmp_root)],
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+            self.assertEqual(proc.returncode, 1)
+            self.assertIn("token_openai_like", proc.stderr)
+            self.assertIn("token_anthropic", proc.stderr)
+            self.assertIn("win_user_path", proc.stderr)
+            self.assertNotIn(proj_token, proc.stderr)
+            self.assertNotIn(ant_token, proc.stderr)
 
 
 if __name__ == "__main__":
