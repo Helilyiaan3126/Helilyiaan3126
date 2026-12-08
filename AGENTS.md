@@ -11,7 +11,7 @@
 | 路径 | 职责说明 |
 | :--- | :--- |
 | `README.md` | 简体中文主名片（保持 70–180 行、平实去油、面向内部伙伴且零 AI 空话套话） |
-| `README_EN.md` | 同步英文对照名片（与中文版保持同等技术深度与 9 个公开仓链接一致） |
+| `README_EN.md` | 同步英文对照名片（与中文版保持同等技术深度，且 10 个展示公开仓链接与归档状态一致） |
 | `tests/test_profile.py` | 零第三方依赖标准库 `unittest`，校验 Mermaid 语法、相对链接、公开仓清单与安检门禁 |
 | `scripts/check_hygiene.py` | 便携零依赖仓库卫生扫描脚本，严禁降低扫描严格度 |
 | `.github/ci.yml.example` | GitHub Actions 离线 CI 模板（严禁在缺少 `workflow` scope 时直接移动到 `.github/workflows/`） |

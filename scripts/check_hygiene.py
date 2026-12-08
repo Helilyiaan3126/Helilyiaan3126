@@ -70,9 +70,12 @@ HARDCODED_ASSIGN_RX = re.compile(
 
 RULES: list[tuple[str, re.Pattern[str]]] = [
     ("token_github_classic", re.compile(r"\bghp_[A-Za-z0-9]{20,}\b")),
+    ("token_github_oauth", re.compile(r"\bgho_[A-Za-z0-9]{20,}\b")),
     ("token_github_pat", re.compile(r"\bgithub_pat_[A-Za-z0-9_]{20,}\b")),
     ("token_huggingface", re.compile(r"\bhf_[A-Za-z0-9]{20,}\b")),
-    ("token_openai_like", re.compile(r"\bsk-[A-Za-z0-9]{16,}\b")),
+    ("token_openai_like", re.compile(r"\bsk-(?:proj-[A-Za-z0-9_-]{20,}|[A-Za-z0-9]{16,})\b")),
+    ("token_anthropic", re.compile(r"\bsk-ant-[A-Za-z0-9_-]{20,}\b")),
+    ("token_aws_access_key", re.compile(r"\b(?:AKIA|ASIA)[0-9A-Z]{16}\b")),
     ("private_key_header", re.compile(r"BEGIN [A-Z ]+ PRIVATE KEY")),
     ("sqlcipher_pragma_key", re.compile(r"(?i)\bpragma\s+key\s*=")),
     ("win_user_path", re.compile(r"(?i)[A-Za-z]:\x5cUsers\x5c[^\x5c\s\"'`]+")),
@@ -121,7 +124,7 @@ def iter_repo_files(root: Path) -> list[Path]:
 
 def iter_staged_files(root: Path) -> list[Path]:
     proc = subprocess.run(
-        ["git", "-C", str(root), "diff", "--cached", "--name-only", "--diff-filter=ACM", "-z"],
+        ["git", "-c", "core.quotepath=false", "-C", str(root), "diff", "--cached", "--name-only", "--diff-filter=ACM", "-z"],
         capture_output=True,
         check=False,
     )
