@@ -16,19 +16,22 @@ If you want to manage storyboards or run **MiniMax H3** video workflows without 
 
 It bundles a Canvas v2 UI, a local bridge, and a plain-HTTP remote scheduler for Windows and macOS. When Codex is installed locally, image generation stays local while video rendering converges on 9 core workflows (U32 multi-ref, Tela turbo multi-ref, Tela turbo FL2VA across 480P/768P/1080P) plus 3 utility workflows routed through a unified cloud 6006 gateway; turning on `FEATURE_LOCAL_GPU` switches the same menu to local GPUs. The active `h3` prompt skill (v2.1) is included in the repo.
 
-### 2. [heli-core-skills](https://github.com/Helilyiaan3126/heli-core-skills) — Six Everyday Agent Skills (v0.2)
+### 2. [heli-core-skills](https://github.com/Helilyiaan3126/heli-core-skills) — Nine Everyday Agent Skills (v0.3)
 
-Six cleaned-up Markdown skills refined through daily use. The three we reach for most often:
+Nine cleaned-up Markdown skills refined through daily use. The three we reach for most often:
 
-- **`plain`** (v2.2): Turns dense technical reports, engineering review updates, formal internal reports, and public READMEs into clear Chinese Markdown without editing residue or unrequested HTML.
-- **`plain-html`** (v6.1): Compiles comparisons, non-technical progress showcases, beginner guides, playbook cards, or plain-text meeting transcripts into zero-dependency single-file offline HTML, shareable long PNGs, or annotated screenshots.
+- **`plain`** (v3.0): Five-principle pedagogy for clear, high-density prose explanations and long-report rewriting (with modular reference sheets), acronyms translated on first mention, plain Markdown only.
+- **`plain-html`** (v7.0): Shares the exact same five-principle pedagogy core as `plain`, packaging comparisons, study guides, parameter references, or plain-text meeting transcripts into zero-dependency single-file offline HTML, shareable long PNGs, or annotated screenshots.
 - **`audio-html`**: Turns course or walkthrough recordings paired with real software screenshots into self-contained interactive HTML tutorials with clickable UI hotspots and step-by-step cards.
 
-Three workflow helpers are packaged alongside them:
+Six more cover engineering guardrails, UI audits, and visual/video direction:
 
 - **`fact-check`**: Verifies claims against primary source files, logs, and receipts, tags verified vs. unverified statements, and lists adaptation differences explicitly.
 - **`grill-cut`**: Checks local facts before asking one concise round of alignment questions, or trims bloated designs with explicit keep / downgrade / cut calls.
 - **`handoff`**: Produces clean handoff notes with exact file paths, a hard split between verified and unverified items, and a copy-ready cold-start prompt.
+- **`ui-audit`**: Dual-track frontend UI review combining Vercel Web Interface Guidelines with Impeccable visual critique and layout simplification.
+- **`video-creative-direction`**: Short-video and promo production standards covering viewing reason, audiovisual structure, decisive proof clips, and separate creative vs. technical checks.
+- **`image-prompt-writing`**: Tool-agnostic image prompting that separates character identity from medium texture and describes space and light photographically.
 
 ---
 
@@ -47,7 +50,7 @@ Outside that, I tinker with **multi-model AI workflows, pre-commit privacy scann
 | Repository | Summary | Stack |
 | :--- | :--- | :--- |
 | [aigc-director-studio](https://github.com/Helilyiaan3126/aigc-director-studio) | AIGC Director Studio v1.0: Canvas v2, 9+3 workflows, cloud 6006 gateway, optional local GPU switch, and `h3` v2.1 skill | `TypeScript`, `React`, `Python` |
-| [heli-core-skills](https://github.com/Helilyiaan3126/heli-core-skills) | 6 general Agent Skills (v0.2): `plain`, `plain-html`, `audio-html`, `fact-check`, `grill-cut`, `handoff` | `Markdown`, `Python` |
+| [heli-core-skills](https://github.com/Helilyiaan3126/heli-core-skills) | 9 general Agent Skills (v0.3): `plain`, `plain-html`, `audio-html`, `fact-check`, `grill-cut`, `handoff`, `ui-audit`, `video-creative-direction`, `image-prompt-writing` | `Markdown`, `Python` |
 | [beat-bridge-studio](https://github.com/Helilyiaan3126/beat-bridge-studio) | Natural-language rhythm briefs + zero-SDK virtual-clock browser capture + FluidSynth MIDI synth and multi-act assembly | `Python`, `Node.js`, `HTML/Canvas` |
 | [mingzhi-director-lab](https://github.com/Helilyiaan3126/mingzhi-director-lab) | Shot decompiler, 10-block visual breakdown, and multi-engine prompt compilers | `Python`, `FastAPI` |
 | [aigc-director-workbench](https://github.com/Helilyiaan3126/aigc-director-workbench) | Local infinite-canvas workbench extending `infinite-canvas` (MIT) with Studio Bridge | `TypeScript`, `React`, `Node.js` |
@@ -63,7 +66,7 @@ Outside that, I tinker with **multi-model AI workflows, pre-commit privacy scann
 flowchart LR
     subgraph ENTRY["Main Entry Points"]
         STU["aigc-director-studio<br/>(Workbench / 9+3 Engine / h3 Skill)"]
-        CORE["heli-core-skills<br/>(plain / plain-html / audio-html & 3 Helpers)"]
+        CORE["heli-core-skills<br/>(plain / plain-html / ui-audit & 6 More)"]
     end
 
     subgraph MODULES["Standalone Modules"]

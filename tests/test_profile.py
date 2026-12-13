@@ -67,6 +67,9 @@ EXPECTED_CORE_SKILLS = (
     "fact-check",
     "grill-cut",
     "handoff",
+    "ui-audit",
+    "video-creative-direction",
+    "image-prompt-writing",
 )
 
 BANNED_EN_BUZZWORDS = (

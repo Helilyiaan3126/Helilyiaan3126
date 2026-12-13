@@ -16,19 +16,22 @@
 
 它把画布 v2 界面、本地桥接和纯 HTTP（超文本传输协议）远端调度包在一起，Windows 和 macOS 都能跑。本机有 Codex 时生图默认走本地，视频生成统一收敛为 9 套主力工作流（U32 多图、Tela 极速多图、Tela 极速首尾帧各 480P/768P/1080P）加 3 套辅助件，经云端 6006 边车网关按需开关机；本机配齐显卡时打开 `FEATURE_LOCAL_GPU` 即可在同一套菜单里切本机跑片。仓库内自带现役的 `h3` 提示词技能（已同步至 v2.1）。
 
-### 2. [heli-core-skills](https://github.com/Helilyiaan3126/heli-core-skills) — 平时改得最多的 6 个通用技能（v0.2）
+### 2. [heli-core-skills](https://github.com/Helilyiaan3126/heli-core-skills) — 平时改得最多的 9 个通用技能（v0.3）
 
-这 6 个 **Agent Skills（智能体技能规范）** 都是日常干活反复改出来的，去掉本机依赖后放出来方便大家直接挂进自己的 AI 助手。最常用的是前面三个：
+这 9 个 **Agent Skills（智能体技能规范）** 都是日常干活反复改出来的，去掉本机依赖后放出来方便大家直接挂进自己的 AI 助手。最常用的是前面三个：
 
-- **`plain`**（v2.2）：让 AI 用自然顺口的中文把复杂东西讲清楚。适合长技术报告、工程改动拍板汇报、正式内部汇报与对外 README，英文缩写首次出现顺手翻成中文，清零加工留痕且严守事实边界，只输出纯文字，不擅自多出网页或图片。
-- **`plain-html`**（v6.1）：把多维度对比、项目进度展示、纯小白上手教程、实战手卡或纯文本会议转写整理成零外部依赖的单文件离线 HTML（网页文件），也支持导出群发长图和在截图上圈注按钮位置。文件发到哪儿双击都能直接打开。
+- **`plain`**（v3.0）：以五条原创教学论为核心的纯文字讲解与长文可读化技能（配按需查阅附页），让 AI 用自然顺口的中文把复杂机制、工程汇报和长报告讲透，英文缩写首现即译，只输出纯文字，不擅自多出网页或图片。
+- **`plain-html`**（v7.0）：与 `plain` 逐字共享五条教学论内核的视觉载体技能，把多维对比、参数百科、复习手册、纯文本会议转写整理为零外部依赖的单文件离线 HTML，也支持导出群发长图和在截图上圈注按钮位置。
 - **`audio-html`**：给带软件界面截图的实操课录音用。把口语转写稿理成一条清晰主线，把真机截图内嵌进单文件 HTML，做成可以点开看局部特写和分步精讲的互动教程。
 
-另外三个顺手附在一起，用来减少协作返工：
+另外六个涵盖协作护栏、前端体检与创意制作：
 
 - **`fact-check`**：查证和算账时只认一手源码、日志和运行回执，分清已实测、文档确认和未核实，有改配就直接列差异表。
 - **`grill-cut`**：复杂任务开工前先自查已知信息，再把真有分歧的地方一次对齐；或者帮方案做减法，逐项说明保留、降级还是砍掉。
 - **`handoff`**：换新对话线程或把项目转给队友时，把真文件路径、已验证与未验证项、以及下一段直接能复制的启动提示词理清楚。
+- **`ui-audit`**：结合 Vercel 硬指标体检与 Impeccable 审美批判，专抓前端可访问性硬伤、去 AI 塑料味和工作台界面减法。
+- **`video-creative-direction`**：短视频与宣传片创意制作标准，先定内容主张与观看理由，再设计视听结构、做样段验证并分开验收创意与工程。
+- **`image-prompt-writing`**：与工具解耦的静态生图提示词写作规范，把角色身份与媒介质感拆开写，用摄影空间和光线语言表现画面。
 
 ---
 
@@ -51,7 +54,7 @@
 | 仓库 | 说明 | 主要技术 |
 | :--- | :--- | :--- |
 | [aigc-director-studio](https://github.com/Helilyiaan3126/aigc-director-studio) | AIGC 导演工作台 v1.0：画布 v2、9+3 统一工作流、云端 6006 边车网关、可选本机显卡开关与 `h3` v2.1 技能 | `TypeScript`、`React`、`Python` |
-| [heli-core-skills](https://github.com/Helilyiaan3126/heli-core-skills) | 6 个通用 Agent Skills（v0.2）：`plain`、`plain-html`、`audio-html`、`fact-check`、`grill-cut`、`handoff` | `Markdown`、`Python` |
+| [heli-core-skills](https://github.com/Helilyiaan3126/heli-core-skills) | 9 个通用 Agent Skills（v0.3）：`plain`、`plain-html`、`audio-html`、`fact-check`、`grill-cut`、`handoff`、`ui-audit`、`video-creative-direction`、`image-prompt-writing` | `Markdown`、`Python` |
 | [beat-bridge-studio](https://github.com/Helilyiaan3126/beat-bridge-studio) | 节拍桥接工坊：自然语言节奏案 + 零 SDK 虚拟时钟网页录屏 + FluidSynth MIDI 母带与分幕合流工具 | `Python`、`Node.js`、`HTML/Canvas` |
 | [mingzhi-director-lab](https://github.com/Helilyiaan3126/mingzhi-director-lab) | 明知分析台：视频拉片拆解、10 块视听结构分析与多引擎提示词反推 | `Python`、`FastAPI` |
 | [aigc-director-workbench](https://github.com/Helilyiaan3126/aigc-director-workbench) | 基于 `infinite-canvas`（MIT）扩展的本地无限画布工作台与分镜看板 | `TypeScript`、`React`、`Node.js` |
@@ -67,7 +70,7 @@
 flowchart LR
     subgraph ENTRY["常用入口"]
         STU["aigc-director-studio<br/>(工作台 / 9+3 引擎 / h3技能)"]
-        CORE["heli-core-skills<br/>(plain / plain-html / audio-html 等6个技能)"]
+        CORE["heli-core-skills<br/>(plain / plain-html / ui-audit 等9个技能)"]
     end
 
     subgraph MODULES["单独拆出的工具"]
